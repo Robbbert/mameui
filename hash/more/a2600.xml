@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8156 -->
+<!-- Number of items in this list = 8158 -->
 <softwarelist name="a2600" description="a2600 loose roms">
 	<software name="a2620d41e7c06004">
 		<description>(000 - $F800) Game Select</description>
@@ -858,7 +858,7 @@
 		<publisher>unknown</publisher>
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="32768">
-				<rom name="1942 (2022)(Al-Nafuur).bin" size="32768" crc="cda8739e" sha1="d354f06e1389b30b2d427052526ce8c9f25fec4b"/>
+				<rom name="1942 (2022)(Al-Nafuur).a26" size="32768" crc="cda8739e" sha1="d354f06e1389b30b2d427052526ce8c9f25fec4b"/>
 			</dataarea>
 		</part>
 	</software>
@@ -5528,7 +5528,7 @@
 		<publisher>unknown</publisher>
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="16384">
-				<rom name="Anguna (2014)(Nathan Tolbert).bin" size="16384" crc="d18e91a1" sha1="8bfbf3d404a15df315bf9c8bf0e5741ac1a42c96"/>
+				<rom name="Anguna (2014)(Nathan Tolbert).a26" size="16384" crc="d18e91a1" sha1="8bfbf3d404a15df315bf9c8bf0e5741ac1a42c96"/>
 			</dataarea>
 		</part>
 	</software>
@@ -13528,7 +13528,7 @@
 		<publisher>unknown</publisher>
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="4096">
-				<rom name="Balloon Trip v3.2 (2018)(Bluswimmer).bin" size="4096" crc="788e371c" sha1="c2c28166e1a784e4c8b8d8683f1bb4dee4f268b1"/>
+				<rom name="Balloon Trip v3.2 (2018)(Bluswimmer).a26" size="4096" crc="788e371c" sha1="c2c28166e1a784e4c8b8d8683f1bb4dee4f268b1"/>
 			</dataarea>
 		</part>
 	</software>
@@ -15788,7 +15788,7 @@
 		<publisher>unknown</publisher>
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="32768">
-				<rom name="Bobby is Home v1.2 (2026)(C. Hammers).bin" size="32768" crc="cfc572e0" sha1="68c0204f61b2384a1e03565c1d2523900dac4421"/>
+				<rom name="Bobby is Home v1.2 (2026)(C. Hammers).a26" size="32768" crc="cfc572e0" sha1="68c0204f61b2384a1e03565c1d2523900dac4421"/>
 			</dataarea>
 		</part>
 	</software>
@@ -57078,7 +57078,7 @@
 		<publisher>unknown</publisher>
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="4096">
-				<rom name="Pac-Man 4K v2e (2014)(Dintar).bin" size="4096" crc="63756311" sha1="e84a347e678851a6ac849f2dca24c115f5e1befe"/>
+				<rom name="Pac-Man 4K v2e (2014)(Dintar).a26" size="4096" crc="63756311" sha1="e84a347e678851a6ac849f2dca24c115f5e1befe"/>
 			</dataarea>
 		</part>
 	</software>
@@ -57158,7 +57158,7 @@
 		<publisher>unknown</publisher>
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="8192">
-				<rom name="Pac-Man 8K v5 (2014)(Dintar).bin" size="8192" crc="ee085471" sha1="59c78aa860fb1c17edf95d6b10de08cdac9977f7"/>
+				<rom name="Pac-Man 8K v5 (2014)(Dintar).a26" size="8192" crc="ee085471" sha1="59c78aa860fb1c17edf95d6b10de08cdac9977f7"/>
 			</dataarea>
 		</part>
 	</software>
@@ -63978,7 +63978,7 @@
 		<publisher>unknown</publisher>
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="32768">
-				<rom name="Roach in Space, A (2019)(VHZC).bin" size="32768" crc="06b1cac9" sha1="cc20e5a545e2a63970beb15c43f7695c191e5a87"/>
+				<rom name="Roach in Space, A (2019)(VHZC).a26" size="32768" crc="06b1cac9" sha1="cc20e5a545e2a63970beb15c43f7695c191e5a87"/>
 			</dataarea>
 		</part>
 	</software>
@@ -66422,6 +66422,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="a26d22009a4c4e92">
+		<description>Sheep It Up (2018)(Dr. Ludos)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="4096">
+				<rom name="Sheep It Up (2018)(Dr. Ludos).a26" size="4096" crc="5be003ad" sha1="d22009a4c4e92e0533bf4379d743f80f53064fde"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="a26730307f1f1b9e">
 		<description>Ship (2007) (Kurt Woloch) (Prototype)</description>
 		<year>????</year>
@@ -67559,6 +67569,16 @@
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="2048">
 				<rom name="Slap_Leather.a26" size="2048" crc="bd3d7f91" sha1="0f5d9e5ae6639cb63bc6ff8265ea12229644d49d"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="a26744882a4a5a91">
+		<description>Slide Boy in Maze Land (2023)(VHZC)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Slide Boy in Maze Land (2023)(VHZC).a26" size="32768" crc="1a7388ca" sha1="744882a4a5a9122e902e5dca743e5b2e42abee32"/>
 			</dataarea>
 		</part>
 	</software>
