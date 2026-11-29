@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8248 -->
+<!-- Number of items in this list = 8247 -->
 <softwarelist name="spectrum_cass" description="spectrum_cass loose roms">
 	<software name="zxs54eb2ea1cbe49">
 		<description>(demo)63 BIT 3 (19xx)(-)</description>
@@ -39519,16 +39519,6 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="56382">
 				<rom name="Mad Nurse (1987)(Firebird)[a].tap" size="56382" crc="3a8aeda6" sha1="d81d63e6412b78e981d03ba03d45045760b0430c"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="zxsc174c676c8321">
-		<description>Mad Nurse 48K (1987)(Firebird Software)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cass" interface="spectrum_cass">
-			<dataarea name="cass" size="53473">
-				<rom name="Mad Nurse 48K (1987)(Firebird Software).tzx" size="53473" crc="a4e7a240" sha1="c174c676c83216b523fc1098beca1597bfc650da"/>
 			</dataarea>
 		</part>
 	</software>
