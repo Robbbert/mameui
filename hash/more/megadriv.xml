@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 2244 -->
+<!-- Number of items in this list = 2248 -->
 <softwarelist name="megadriv" description="megadriv loose roms">
 	<software name="gen27dbe96f5478e">
 		<description>(demo)akira (prototype)</description>
@@ -5582,6 +5582,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen94f411f9091ce">
+		<description>Comix Zone PT-BR (2026)(Magall)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Comix Zone PT-BR (2026)(Magall).bin" size="4194304" crc="aeeca4e8" sha1="94f411f9091ce1204e07d5db1bae4f606c341afb"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen2bd102925806d">
 		<description>Comix Zone Trax (music)</description>
 		<year>????</year>
@@ -10152,6 +10162,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen7fc3da2ce9b98">
+		<description>Jewel Master PT-BR (2026)(Charles Jr)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Jewel Master PT-BR (2026)(Charles Jr).bin" size="1048576" crc="5f2011a3" sha1="7fc3da2ce9b983596cae36ad123df5ed9c8ac942"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen9c1e91b326df5">
 		<description>Jewel Master T-Spa v2.0 (2022)(Wave)</description>
 		<year>????</year>
@@ -13462,6 +13482,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen6df76047956c9">
+		<description>Pang Beta v0.59 (2026)(DavidGames)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="1441792">
+				<rom name="Pang Beta v0.59 (2026)(DavidGames).bin" size="1441792" crc="3f5edd0a" sha1="6df76047956c94c8af634664d6ef7b75525545dd"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen02cafb5507e7e">
 		<description>Pang Beta v0.61 (2026)(DavidGames)</description>
 		<year>????</year>
@@ -15979,6 +16009,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="4194304">
 				<rom name="Shinobi Beta 3 (2026)(Oldschool Is Beautiful).bin" size="4194304" crc="53a81527" sha1="35484d349682aede8ac4cb448c6e60294b45ef2b"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen5b6bc1f121bfd">
+		<description>Shinobi III - O Retorno do Mestre Ninja PT-BR (2026)(Magall)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Shinobi III - O Retorno do Mestre Ninja PT-BR (2026)(Magall).bin" size="2097152" crc="6bd16304" sha1="5b6bc1f121bfd80bececf315e08d4ceed18ac4ee"/>
 			</dataarea>
 		</part>
 	</software>
