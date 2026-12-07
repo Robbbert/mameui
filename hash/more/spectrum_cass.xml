@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8242 -->
+<!-- Number of items in this list = 8257 -->
 <softwarelist name="spectrum_cass" description="spectrum_cass loose roms">
 	<software name="zxs54eb2ea1cbe49">
 		<description>(demo)63 BIT 3 (19xx)(-)</description>
@@ -6262,6 +6262,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxsb5926b65bb4ab">
+		<description>Antiquity Jones 48K (2012)(Paul Jenkinson)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="37652">
+				<rom name="Antiquity Jones 48K (2012)(Paul Jenkinson).tzx" size="37652" crc="7d584612" sha1="b5926b65bb4ab0400bf486f4acbb604122ddbc84"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxsbd72c20e9510a">
 		<description>Antteroo (1985)(Central Solutions)</description>
 		<year>????</year>
@@ -6309,6 +6319,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="75630">
 				<rom name="APB - All Points Bulletin (1989)(Domark)(128k).tap" size="75630" crc="1d6e4ca9" sha1="c4c25fa20f7dc1d4ee857ae76b9ac503672b8699"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs08373796c4207">
+		<description>Apocalipsis Zombie ES v29 128K (2026)(Michel Songs)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="298421">
+				<rom name="Apocalipsis Zombie ES v29 128K (2026)(Michel Songs).tap" size="298421" crc="31b38408" sha1="08373796c4207cab27639603a8af7eca2d889914"/>
 			</dataarea>
 		</part>
 	</software>
@@ -17632,6 +17652,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxs4356a0ab9c458">
+		<description>Criptas de Krael, Las 48K-AY (2026)(Bugram Software)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="27499">
+				<rom name="Criptas de Krael, Las 48K-AY (2026)(Bugram Software).tap" size="27499" crc="75c76f85" sha1="4356a0ab9c458e766b6395cae9c3a2962a1590a1"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxscb4fd7d09e19b">
 		<description>Critical Mass (1985)(Durell)</description>
 		<year>????</year>
@@ -18929,6 +18959,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="64229">
 				<rom name="Dark Knight, The ES 128K (2024)(Mananuk).tap" size="64229" crc="8db09e89" sha1="24258aed5030cf70755179d5950939bab225981a"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs26aa387bcb3a1">
+		<description>Dark Maze EN-ES 48K-AY (2026)(Quatro Games)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="29897">
+				<rom name="Dark Maze EN-ES 48K-AY (2026)(Quatro Games).tap" size="29897" crc="13db7686" sha1="26aa387bcb3a197b1a0802f2715b7e5ecc5ad5eb"/>
 			</dataarea>
 		</part>
 	</software>
@@ -21319,6 +21359,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="63208">
 				<rom name="Doom Pit 128K (2017)(Monument Microgames).tap" size="63208" crc="ed3fc3ca" sha1="703d41a2c601ba28e0015fa63d22b4371fc10bfa"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs2d38eaf0ccb6e">
+		<description>Doom Pit 128K (2017)(Monument Microgames)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="63512">
+				<rom name="Doom Pit 128K (2017)(Monument Microgames).tzx" size="63512" crc="37f48e71" sha1="2d38eaf0ccb6e196232b42417c3e85b9aed109ae"/>
 			</dataarea>
 		</part>
 	</software>
@@ -29722,6 +29772,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxsa34415fe381fd">
+		<description>Great Giana Sisters, The - German loading screen v1.0.6 128K (2026)(Kirby2000)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="130975">
+				<rom name="Great Giana Sisters, The - German loading screen v1.0.6 128K (2026)(Kirby2000).tzx" size="130975" crc="b256c3f2" sha1="a34415fe381fdbbe85f2903f4046711e02a51600"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxsbac579b67851f">
 		<description>Great Giana Sisters, The - UK loading screen v1.0.4 128K (2026)(Kirby2000)</description>
 		<year>????</year>
@@ -29729,6 +29789,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="130975">
 				<rom name="Great Giana Sisters, The - UK loading screen v1.0.4 128K (2026)(Kirby2000).tzx" size="130975" crc="74e6b192" sha1="bac579b67851f4f61aa27a029ba9371c508d822a"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsb12d95e9d1926">
+		<description>Great Giana Sisters, The - UK loading screen v1.0.6 128K (2026)(Kirby2000)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="130975">
+				<rom name="Great Giana Sisters, The - UK loading screen v1.0.6 128K (2026)(Kirby2000).tzx" size="130975" crc="5281afad" sha1="b12d95e9d1926fb91728028763eaae44c261edd9"/>
 			</dataarea>
 		</part>
 	</software>
@@ -29949,6 +30019,26 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="23822">
 				<rom name="Grid Run (1983)(Arcade Software).tap" size="23822" crc="9486f2d7" sha1="93c4378ca74ad164b628dcbb660cc26d9f06341a"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxse05bf72f2f32c">
+		<description>Grid Soccer EN 48K (2026)(AlColella)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="36855">
+				<rom name="Grid Soccer EN 48K (2026)(AlColella).tap" size="36855" crc="f4454bf6" sha1="e05bf72f2f32c3c696865a7d4c95d50843c3f3bd"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxse68570e7ae19a">
+		<description>Grid Soccer PT 48K (2026)(AlColella)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="37030">
+				<rom name="Grid Soccer PT 48K (2026)(AlColella).tap" size="37030" crc="38fefd27" sha1="e68570e7ae19a69a9b6a8500235d0ad7ea8a7d7d"/>
 			</dataarea>
 		</part>
 	</software>
@@ -58412,6 +58502,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxse0c917e9098fe">
+		<description>Snake Rattle n Roll v1.0.1 128K (2026)(Kirby2000)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="212700">
+				<rom name="Snake Rattle n Roll v1.0.1 128K (2026)(Kirby2000).tap" size="212700" crc="21a080dd" sha1="e0c917e9098fe30da1ca3bd8db30ee504db0e352"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxs8ed21c6097e93">
 		<description>Snake v3 48K (2022)(JBizzel)</description>
 		<year>????</year>
@@ -60862,6 +60962,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxs139c6e19a7b33">
+		<description>Star Wars - The Empire Strikes Back ZX v24e 48K-AY (2026)(FG&amp;AI)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="37826">
+				<rom name="Star Wars - The Empire Strikes Back ZX v24e 48K-AY (2026)(FG&amp;AI).tap" size="37826" crc="7ec9b32c" sha1="139c6e19a7b335bdf58debebeff1f33130f00db9"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxsa79f0f6bf2080">
 		<description>Star Wars 2 - The Empire Strikes Back (1988)(Domark Ltd)</description>
 		<year>????</year>
@@ -61859,6 +61969,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="55835">
 				<rom name="Stunt Car Racer 128K (1989)(Micro Style).tap" size="55835" crc="fdd995ec" sha1="dc38b8799d634ce7117a455b09c58d16ed288c12"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsd4ea24adb6c02">
+		<description>Stunt Cycle v1.1 48K-AY (2026)(Gentlemen's Pixel Club)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="44492">
+				<rom name="Stunt Cycle v1.1 48K-AY (2026)(Gentlemen's Pixel Club).tap" size="44492" crc="f1e2488f" sha1="d4ea24adb6c02dea00738dd196e519f271aa4b04"/>
 			</dataarea>
 		</part>
 	</software>
@@ -67232,6 +67352,26 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxsc0da250a8b5bc">
+		<description>Valkyr ZX v1.3 128K (2026)(Guardi Rock)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="34600">
+				<rom name="Valkyr ZX v1.3 128K (2026)(Guardi Rock).tzx" size="34600" crc="897cb056" sha1="c0da250a8b5bc07cc3f1a7155a4ee3928a92e864"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs1647e62959be1">
+		<description>Valkyr ZX v1.3 48K (2026)(Guardi Rock)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="35337">
+				<rom name="Valkyr ZX v1.3 48K (2026)(Guardi Rock).tzx" size="35337" crc="18696025" sha1="1647e62959be1b7744ae00cc67fe45c819699897"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxs9c966370e3732">
 		<description>Valley, The (1982)(ASP Software Ltd)</description>
 		<year>????</year>
@@ -70329,6 +70469,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="35732">
 				<rom name="ZEN II 48K (2015)(Einar Saukas).tap" size="35732" crc="3e1fb513" sha1="b6ec5948c41c23df0152e25c6c855d295b6d2161"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs3c92364c88fbe">
+		<description>Zero Degrees Kelvin 128K (2026)(Guardi Rock)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="109577">
+				<rom name="Zero Degrees Kelvin 128K (2026)(Guardi Rock).tzx" size="109577" crc="262107f6" sha1="3c92364c88fbe886f2b97ed79d05805105b30465"/>
 			</dataarea>
 		</part>
 	</software>

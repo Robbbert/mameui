@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 2248 -->
+<!-- Number of items in this list = 2257 -->
 <softwarelist name="megadriv" description="megadriv loose roms">
 	<software name="gen27dbe96f5478e">
 		<description>(demo)akira (prototype)</description>
@@ -4812,6 +4812,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gena6f3158be13bd">
+		<description>Black Tiger v2.0.1 (2026)(rester159)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Black Tiger v2.0.1 (2026)(rester159).bin" size="4194304" crc="4268185b" sha1="a6f3158be13bdc2e9c77a2501fccc948e722cf47"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="genabb1e7c71516e">
 		<description>blacktiger_MD_v1.9.4</description>
 		<year>????</year>
@@ -6262,6 +6272,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="genaefa5e8d4f38b">
+		<description>Double Dragon Zeebo EN v5 FIX (2025-26)(carachapadu)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Double Dragon Zeebo EN v5 FIX (2025-26)(carachapadu).bin" size="4194304" crc="da11c8c3" sha1="aefa5e8d4f38bd5829e120929544307f8b59fdd7"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="genb4e700321d3a8">
 		<description>Double Dragon Zeebo ES v4 (2025-26)(carachapadu)_1</description>
 		<year>????</year>
@@ -6272,6 +6292,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gendec6a8d24fa3b">
+		<description>Double Dragon Zeebo ES v5 FIX (2025-26)(carachapadu)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Double Dragon Zeebo ES v5 FIX (2025-26)(carachapadu).bin" size="4194304" crc="2dd6b7c5" sha1="dec6a8d24fa3bdae66425b5b84af958a0c17793e"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen94949be02fdd4">
 		<description>Double Dragon Zeebo PT v4 (2025-26)(carachapadu)_1</description>
 		<year>????</year>
@@ -6279,6 +6309,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="4194304">
 				<rom name="Double Dragon Zeebo PT v4 (2025-26)(carachapadu)_1.bin" size="4194304" crc="395215fb" sha1="94949be02fdd4a68f6cf8b753706b31d4ba5ac78"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen451e8e00d65f4">
+		<description>Double Dragon Zeebo PT v5 FIX (2025-26)(carachapadu)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Double Dragon Zeebo PT v5 FIX (2025-26)(carachapadu).bin" size="4194304" crc="316160e6" sha1="451e8e00d65f4902ee3d87a284ee3534a448ff6a"/>
 			</dataarea>
 		</part>
 	</software>
@@ -6409,6 +6449,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="1966080">
 				<rom name="Dungeon Durban v0.9.0 (2026)(Durban Games).bin" size="1966080" crc="991e2234" sha1="3e9cc7e763155b38e7ce31d8b964d789dc8c2396"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen581388f47cd12">
+		<description>Dungeon Durban v1.0.1 (2026)(Durban Games)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Dungeon Durban v1.0.1 (2026)(Durban Games).bin" size="2097152" crc="d9fceb29" sha1="581388f47cd122e6be1d48e5a71f9901c02f1320"/>
 			</dataarea>
 		</part>
 	</software>
@@ -9733,12 +9783,12 @@
 		</part>
 	</software>
 	<software name="gen38f4611d9c1a9">
-		<description>HangOn_MD_v1.12</description>
+		<description>Hang-On v1.12 (2026)(ShinobiZ)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="4194304">
-				<rom name="HangOn_MD_v1.12.bin" size="4194304" crc="20709eac" sha1="38f4611d9c1a9a15fdf8ee1569418237eaff6a5f"/>
+				<rom name="Hang-On v1.12 (2026)(ShinobiZ).bin" size="4194304" crc="20709eac" sha1="38f4611d9c1a9a15fdf8ee1569418237eaff6a5f"/>
 			</dataarea>
 		</part>
 	</software>
@@ -14089,6 +14139,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="4194304">
 				<rom name="Phantasy_Star_IV(J).bin" size="4194304" crc="b23cd7aa" sha1="e0ebd4ed95eeabb47b2c59b8fb779536fc397974"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen0de470c3031f5">
+		<description>Phantom Gear (2026)(Bits Rule Games)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="3336069">
+				<rom name="Phantom Gear (2026)(Bits Rule Games).bin" size="3336069" crc="e50a6429" sha1="0de470c3031f55582f569835dfdae1bba277ff22"/>
 			</dataarea>
 		</part>
 	</software>
@@ -18872,6 +18932,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen55877ec362470">
+		<description>sor3_definitive</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="3145728">
+				<rom name="sor3_definitive.bin" size="3145728" crc="1cabe738" sha1="55877ec362470a05da219308ba920e196cacd93e"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="genb2f8cc1984d39">
 		<description>SoR3_Extreme_v042_Hack</description>
 		<year>????</year>
@@ -20712,6 +20782,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen86257f3764c87">
+		<description>Tiger Road v1.4 (2026)(hombreimaginario)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2490368">
+				<rom name="Tiger Road v1.4 (2026)(hombreimaginario).bin" size="2490368" crc="ca9c339b" sha1="86257f3764c87fa0fec5488a08df51036a6a05ea"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gencfb77651c259d">
 		<description>Time Invaders v0.02 (2005)(Haroldo)(PD)</description>
 		<year>????</year>
@@ -21839,6 +21919,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="Wonder Boy - Arcade Port v1.2 (2026)(ShinobiZ).bin" size="2097152" crc="e8a52997" sha1="adcc403feb00ab470d3e7055738b3eacab4037cf"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen0d8e72577ebaa">
+		<description>Wonder Boy - Arcade Port v2.1 (2026)(ShinobiZ)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Wonder Boy - Arcade Port v2.1 (2026)(ShinobiZ).bin" size="2097152" crc="4699d472" sha1="0d8e72577ebaaf10d4fb6f9b883de6faad6b4c7e"/>
 			</dataarea>
 		</part>
 	</software>
