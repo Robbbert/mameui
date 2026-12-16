@@ -31,6 +31,7 @@
 #include "video/mc6845.h"
 #include "emupal.h"
 #include "screen.h"
+#include "softlist_dev.h"
 #include "speaker.h"
 #include "softlist_dev.h"
 
@@ -664,13 +665,14 @@ void multi8_state::multi8(machine_config &config)
 	m_cass->set_default_state(CASSETTE_STOPPED | CASSETTE_MOTOR_ENABLED | CASSETTE_SPEAKER_ENABLED);
 	m_cass->add_route(ALL_OUTPUTS, "mono", 0.05);
 	m_cass->set_interface("multi8_cass");
-	SOFTWARE_LIST(config, "cass_list").set_original("multi8");
 
 	I8251(config, m_uart); // for cassette
 	m_uart->txd_handler().set([this] (bool state) { m_cassbit = state; });
 
 	PIT8253(config, "pit");
 	PIC8259(config, "pic");
+
+	SOFTWARE_LIST(config, "cass_list").set_original("multi8_cass");
 
 	//UPD765A(config, "fdc", false, true);
 	//FLOPPY_CONNECTOR(config, "fdc:0", multi8_floppies, "525hd", floppy_image_device::default_mfm_floppy_formats);
