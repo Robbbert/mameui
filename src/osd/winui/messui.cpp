@@ -95,6 +95,7 @@ static const device_entry s_devices[] =
 	{ "flop",  IDI_SO_FLOP,    "Floppy disk images" },
 	{ "disk",  IDI_SO_FLOP,    "Floppy disk images" },
 	{ "hard",  IDI_SO_HARD,    "Hard disk images" },
+	{ "sasi",  IDI_SO_HARD,    "Hard disk images" },
 	{ "cyln",  IDI_SO_CYLN,    "Cylinders" },
 	{ "cass",  IDI_SO_CASS,    "Cassette images" },
 	{ "card",  IDI_SO_PCRD,    "Punchcard images" },

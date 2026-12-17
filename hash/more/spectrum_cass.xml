@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8257 -->
+<!-- Number of items in this list = 8256 -->
 <softwarelist name="spectrum_cass" description="spectrum_cass loose roms">
 	<software name="zxs54eb2ea1cbe49">
 		<description>(demo)63 BIT 3 (19xx)(-)</description>
@@ -6259,16 +6259,6 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="37612">
 				<rom name="Antiquity Jones 48K (2012)(Paul Jenkinson).tap" size="37612" crc="74f2526d" sha1="45408a78596fe7f785c972d4bc281a7da349f630"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="zxsb5926b65bb4ab">
-		<description>Antiquity Jones 48K (2012)(Paul Jenkinson)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cass" interface="spectrum_cass">
-			<dataarea name="cass" size="37652">
-				<rom name="Antiquity Jones 48K (2012)(Paul Jenkinson).tzx" size="37652" crc="7d584612" sha1="b5926b65bb4ab0400bf486f4acbb604122ddbc84"/>
 			</dataarea>
 		</part>
 	</software>
