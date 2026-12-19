@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 4238 -->
+<!-- Number of items in this list = 4256 -->
 <softwarelist name="snes" description="snes loose roms">
 	<software name="snsd1346f1df3666">
 		<description>(demo) STRDEMO</description>
@@ -33132,6 +33132,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns935bb8c67fa54">
+		<description>Spriggan Powered PT-BR (2026)(ByFTR)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Spriggan Powered PT-BR (2026)(ByFTR).sfc" size="2097152" crc="6ffd2802" sha1="935bb8c67fa54b1b3f9c23ca62d51e2ea8e9ba54"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns2912cec37de05">
 		<description>Springboard and Shells by Penangbenny (SMW1 Hack)</description>
 		<year>????</year>
@@ -33522,6 +33532,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns87dfe62c74c39">
+		<description>Sunset Riders PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Sunset Riders PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="85277ba6" sha1="87dfe62c74c39555910075d8b3465b8edcfbd4cd"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snsff0e2eae0068e">
 		<description>Sunset Riders</description>
 		<year>????</year>
@@ -33682,6 +33702,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="snse848ef9b79831">
+		<description>Super Bomberman 2 PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Super Bomberman 2 PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="df4c239d" sha1="e848ef9b7983135cf9ecc317fd7ee90755e3410a"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snscf2d907848a46">
 		<description>Super Bomberman 3 (J)(1995)(Hudson Soft)</description>
 		<year>????</year>
@@ -33702,6 +33732,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns161669b8d1358">
+		<description>Super Bomberman 3 PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Super Bomberman 3 PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="33875013" sha1="161669b8d1358f691958d24a8309e1b7b99cf13d"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns417d5ace7e51b">
 		<description>Super Bomberman 5 (USA)</description>
 		<year>????</year>
@@ -33709,6 +33749,26 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="4194304">
 				<rom name="Super Bomberman 5 (USA).sfc" size="4194304" crc="c25ab56a" sha1="417d5ace7e51baafb69d20ce15ff0894d91c70c5"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns1f77d4079ce0e">
+		<description>Super Bomberman 5 PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Super Bomberman 5 PT-BR (2026)(Diegoshark).sfc" size="4194304" crc="69b9edc6" sha1="1f77d4079ce0e987eb6f853db9df14579a150cad"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns0af78a7681aba">
+		<description>Super Bomberman PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Super Bomberman PT-BR (2026)(Diegoshark).sfc" size="1048576" crc="b85f5734" sha1="0af78a7681abaf6ea0332b99cd1533f4abfae2ef"/>
 			</dataarea>
 		</part>
 	</software>
@@ -33789,6 +33849,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="3145728">
 				<rom name="Super Castlevania IV Co-Op - SA-1 v1.01 (2026)(MateriaShrine).sfc" size="3145728" crc="3ccc0afc" sha1="8556a4c48b4ca2534265d1fedda5f435c11dff6d"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns33d00056135bd">
+		<description>Super Castlevania IV PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="3145728">
+				<rom name="Super Castlevania IV PT-BR (2026)(Diegoshark).sfc" size="3145728" crc="e44d2aaa" sha1="33d00056135bddad2f8fcebebcecca89ff4e6628"/>
 			</dataarea>
 		</part>
 	</software>
@@ -38362,6 +38432,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="snsa00f3924bc3d8">
+		<description>Super Ninja-kun PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Super Ninja-kun PT-BR (2026)(Diegoshark).sfc" size="1048576" crc="671dd02d" sha1="a00f3924bc3d8f4335e965dbdad916203aecd7f6"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snsb4a04bbd1109e">
 		<description>Super Ninji Land Reawakened (2025)(Idunno)</description>
 		<year>????</year>
@@ -38972,6 +39052,26 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns70e131328c802">
+		<description>Super Valis IV PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Super Valis IV PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="76f4a2c0" sha1="70e131328c802cf040b3bb15276c51f2fe313e38"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns03ca04b6ad114">
+		<description>Super Variable Geo PT-BR v1.1 (2026)(FL_LOKO)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="3145728">
+				<rom name="Super Variable Geo PT-BR v1.1 (2026)(FL_LOKO).sfc" size="3145728" crc="5f21cbae" sha1="03ca04b6ad1140f2cff55a52d1b94c7e20627f22"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns2ccfa3ff4e918">
 		<description>Super Wario World (SMW1 Hack)</description>
 		<year>????</year>
@@ -39539,6 +39639,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="1049088">
 				<rom name="TAEKWON-DO (K).sfc" size="1049088" crc="45141b23" sha1="8a6328ff4d539800c6cd6dc7598993bc21325e3e"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns550430ee7ef58">
+		<description>Taekwon-Do T-Eng T-Por v1.1 (2026)(Patch Clan)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Taekwon-Do T-Eng T-Por v1.1 (2026)(Patch Clan).sfc" size="2097152" crc="9a1afca0" sha1="550430ee7ef580c76e176a936869abcfe6355664"/>
 			</dataarea>
 		</part>
 	</software>
@@ -40452,6 +40562,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns6955824e5f911">
+		<description>Toy Story PT-BR v1.1 (2026)(eki2008)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Toy Story PT-BR v1.1 (2026)(eki2008).sfc" size="4194304" crc="8e817f4b" sha1="6955824e5f911337103eab89005745dba5dd751d"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns11e168ef9a105">
 		<description>Trans-America Ultra Quiz T-Eng v1.1 (2025)(krokodyl)</description>
 		<year>????</year>
@@ -40642,6 +40762,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns3ac702b27c857">
+		<description>Ultima VI - The False Prophet PT-BR v.Piloto 0.52 (2026)(Arlesson Urameshy)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Ultima VI - The False Prophet PT-BR v.Piloto 0.52 (2026)(Arlesson Urameshy).sfc" size="1048576" crc="d07ac969" sha1="3ac702b27c857d651873f77a98ad8a5f5c847480"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns384b54d4eccb2">
 		<description>Ultimate Fighter (U)(1994)(Culture Brain)</description>
 		<year>????</year>
@@ -40729,6 +40859,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="Umihara Kawase Nagori (Hack).sfc" size="2097152" crc="bba4c1fe" sha1="e2ad6fc778dd445b1a8260fc9b0cdbe09d2417fc"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="snse72195dc81f81">
+		<description>Umihara Kawase PT-BR (2026)(Hawksd)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Umihara Kawase PT-BR (2026)(Hawksd).sfc" size="1048576" crc="952303c5" sha1="e72195dc81f811ed333a97f8b6295ff9b890297e"/>
 			</dataarea>
 		</part>
 	</software>
@@ -42252,6 +42392,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="snsc4969d5017314">
+		<description>Ys III - Wanderers from Ys PT-BR v1.4 (2026)(Hawksd)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Ys III - Wanderers from Ys PT-BR v1.4 (2026)(Hawksd).sfc" size="1048576" crc="412df6ae" sha1="c4969d501731404913ab79691d0228ff965fd03a"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns1ec73ab6f7bf4">
 		<description>Ys IV - Mask of the Sun (J)(1993)(Nihon Falcom)</description>
 		<year>????</year>
@@ -42269,6 +42419,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="1572864">
 				<rom name="Ys IV - Mask of the Sun (Japan) [En v2.0 by Aeon Genesis].sfc" size="1572864" crc="1add47f0" sha1="f6c6720b651abf2038ee0d35ae52f4965f77bed8"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns2ba9bb5d64bd6">
+		<description>Ys IV - Mask of the Sun PT-BR v1.1 (2026)(Hawksd)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Ys IV - Mask of the Sun PT-BR v1.1 (2026)(Hawksd).sfc" size="2097152" crc="90399682" sha1="2ba9bb5d64bd60d0c67e941be3315b5709d0f271"/>
 			</dataarea>
 		</part>
 	</software>
@@ -42312,6 +42472,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns7024f599f6ad6">
+		<description>Yu Yu Hakusho - Edicao Especial PT-BR v2.2 (2026)(anondaniel)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Yu Yu Hakusho - Edicao Especial PT-BR v2.2 (2026)(anondaniel).sfc" size="4194304" crc="26cd3e45" sha1="7024f599f6ad6a7c4304a5c920fb012d3cc9155b"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snse424ec29289a8">
 		<description>Yu Yu Hakusho 2 - The Fighting Chapter PT-BR v1.0 (2024)(Hextinkers)</description>
 		<year>????</year>
@@ -42339,6 +42509,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="Zappy Hack 1.1 (SMW1 Hack).sfc" size="2097152" crc="03ba1ad9" sha1="8463e8dfb1a9277a520ab374877e550ba260a4c6"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns1127cea520cff">
+		<description>Ze Colmeia PT-BR (2026)(Diegoshark)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Ze Colmeia PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="cf993734" sha1="1127cea520cffc60f4139f6338c37d8ce4ec61e9"/>
 			</dataarea>
 		</part>
 	</software>

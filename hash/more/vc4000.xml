@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 22 -->
+<!-- Number of items in this list = 13 -->
 <softwarelist name="vc4000" description="vc4000 loose roms">
 	<software name="vc4da88fbb744bd4">
 		<description>Air Sea Battle</description>
@@ -32,16 +32,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="vc4ae31d65d03a9c">
-		<description>Cowboy</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Cowboy.bin" size="2048" crc="de0d246c" sha1="ae31d65d03a9c699b48970817295e8edbabd70cd"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="vc48aac6a913be0f">
 		<description>DEMO</description>
 		<year>????</year>
@@ -62,16 +52,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="vc4a985f128458a9">
-		<description>Head On</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Head On.BIN" size="2048" crc="ff39521a" sha1="a985f128458a9ccaeb15894c4ad04a8634af9339"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="vc4788bf78277c63">
 		<description>Horse Racing</description>
 		<year>????</year>
@@ -82,16 +62,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="vc487f38511e3b18">
-		<description>Invaders</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Invaders.BIN" size="2048" crc="6ae47072" sha1="87f38511e3b182cd09cc53825ac2aa952256e3f7"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="vc46dba1bd1c825a">
 		<description>KABOOM</description>
 		<year>????</year>
@@ -99,26 +69,6 @@
 		<part name="cart" interface="vc4000_cart">
 			<dataarea name="rom" size="2048">
 				<rom name="KABOOM.BIN" size="2048" crc="1efcade3" sha1="6dba1bd1c825a370f3d16f60e8db5b7e3d5b261c"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="vc4a1abf569f458d">
-		<description>Labyrinth</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Labyrinth.BIN" size="2048" crc="7b2b2b61" sha1="a1abf569f458dde8aefe11df5a4603da96c82e49"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="vc41e1f3f51f1245">
-		<description>Laser Attack</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Laser Attack.BIN" size="2048" crc="c44fabb1" sha1="1e1f3f51f1245fe6e3f854c5b2a43be0e6dc4524"/>
 			</dataarea>
 		</part>
 	</software>
@@ -152,36 +102,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="vc4208038dba5ff5">
-		<description>Pinball</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Pinball.BIN" size="2048" crc="c6b2cd9a" sha1="208038dba5ff56c115d7fdebfb71973a87f814e7"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="vc4eff47857e94b0">
-		<description>Planet Defender</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Planet Defender.BIN" size="2048" crc="2aeb516e" sha1="eff47857e94b0610780d5b1c4721aefb3c12cabc"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="vc401a9f080eacb0">
-		<description>Shoot Out</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Shoot Out.BIN" size="2048" crc="b589f093" sha1="01a9f080eacb0ffd73522006fba5ad2106e8183a"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="vc42d1875323caf4">
 		<description>STUB</description>
 		<year>????</year>
@@ -199,16 +119,6 @@
 		<part name="cart" interface="vc4000_cart">
 			<dataarea name="rom" size="2048">
 				<rom name="STUB[pd].BIN" size="2048" crc="4cdc29a8" sha1="73897e70e5eea7c932acd92500e659e328c09426"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="vc42177abd604b9e">
-		<description>Super Knockout</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="vc4000_cart">
-			<dataarea name="rom" size="2048">
-				<rom name="Super Knockout.BIN" size="2048" crc="3467cf62" sha1="2177abd604b9eb263d0fdb66f92452d2a09c1306"/>
 			</dataarea>
 		</part>
 	</software>
