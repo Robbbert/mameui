@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8256 -->
+<!-- Number of items in this list = 8257 -->
 <softwarelist name="spectrum_cass" description="spectrum_cass loose roms">
 	<software name="zxs54eb2ea1cbe49">
 		<description>(demo)63 BIT 3 (19xx)(-)</description>
@@ -19842,6 +19842,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxs5a2e070948b0b">
+		<description>Delta Tau One 80</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="17741">
+				<rom name="Delta Tau One 80.tap" size="17741" crc="3185ac6d" sha1="5a2e070948b0bed1e90009f5fdf029591623fac0"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxs0d7d57bc388e9">
 		<description>Delta Wing (1984)(Creative Sparks)</description>
 		<year>????</year>
@@ -30333,12 +30343,12 @@
 		</part>
 	</software>
 	<software name="zxs0d62591450805">
-		<description>GVolcano 128K (2022)(xavisan)</description>
+		<description>GVolcano 128K (2022)(Xavisan)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="39024">
-				<rom name="GVolcano 128K (2022)(xavisan).tap" size="39024" crc="0b6fe4c5" sha1="0d625914508054287036867e703c5bd8a65e164a"/>
+				<rom name="GVolcano 128K (2022)(Xavisan).tap" size="39024" crc="0b6fe4c5" sha1="0d625914508054287036867e703c5bd8a65e164a"/>
 			</dataarea>
 		</part>
 	</software>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 4256 -->
+<!-- Number of items in this list = 4267 -->
 <softwarelist name="snes" description="snes loose roms">
 	<software name="snsd1346f1df3666">
 		<description>(demo) STRDEMO</description>
@@ -5942,6 +5942,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns6a624549fe28c">
+		<description>Chivi Panic (2026)(Frosties).sfc</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Chivi Panic (2026)(Frosties).sfc.sfc" size="2097152" crc="e125ff64" sha1="6a624549fe28cb3c5ae3c210b0f5ad78c2f55f7e"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns713b3b8e3ca2a">
 		<description>Cho Aniki - Buff Battle Ballad T-Eng v1.01 (2023)(Stardust Crusaders)</description>
 		<year>????</year>
@@ -11582,6 +11592,26 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="snsbf40c63deedba">
+		<description>First Queen - Ornic Chronicles T-Eng v1.1 (2026)(Stoneboat).sfc</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="First Queen - Ornic Chronicles T-Eng v1.1 (2026)(Stoneboat).sfc.sfc" size="2097152" crc="58d29f0d" sha1="bf40c63deedba41c2c4f0f5e3388dc92de6a6fd9"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="snsdb7407f394bad">
+		<description>First Queen - Ornic Senki (J)(1994)(Culture Brain).sfc</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="First Queen - Ornic Senki (J)(1994)(Culture Brain).sfc.sfc" size="1048576" crc="be3de834" sha1="db7407f394badc1fc0978ce31073fc7a1a35599f"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snsb71ad5890ff8d">
 		<description>FlashBack (E) [T+Spa_DeepQuasar]</description>
 		<year>????</year>
@@ -13372,6 +13402,26 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns6dec225946050">
+		<description>Hokuto no Ken 5 - Tenma Ryuuseiden Ai Zesshou (J)(1992)(Toei Animation)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Hokuto no Ken 5 - Tenma Ryuuseiden Ai Zesshou (J)(1992)(Toei Animation).sfc" size="1048576" crc="68bdcbd7" sha1="6dec225946050ba3af1ef102f8c039ee3279c5d9"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="snsef24a81c278fb">
+		<description>Hokuto no Ken 5 - Tenma Ryuuseiden Ai Zesshou T-Eng (2026)(SegataKenshiro)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Hokuto no Ken 5 - Tenma Ryuuseiden Ai Zesshou T-Eng (2026)(SegataKenshiro).sfc" size="2097152" crc="c53a3e61" sha1="ef24a81c278fb18990b310090cd90d9579b9bbc5"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns9f3562be4dde2">
 		<description>Holy Umbrella - Dondera's Wild!! T-Eng (2009)(Aeon Genesis)</description>
 		<year>????</year>
@@ -15149,6 +15199,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="1572864">
 				<rom name="Knights of the Round.sfc" size="1572864" crc="feae746d" sha1="010a23558a48d778342768f93887ed03720e0418"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns98f59de405fd1">
+		<description>KONKON Last Light (Rev 1)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="KONKON Last Light (Rev 1).sfc" size="2097152" crc="e4d6d24c" sha1="98f59de405fd14dd60325ae718f43408f9ba6d2d"/>
 			</dataarea>
 		</part>
 	</software>
@@ -19172,6 +19232,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns95aa89112af56">
+		<description>mars_lander</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="262144">
+				<rom name="mars_lander.sfc" size="262144" crc="f384ead3" sha1="95aa89112af56a049fa31a3d612d272387bec43c"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snsafb6c62400c01">
 		<description>Marvel Super Heroes - War of the Gems Redux v2.1 (2025-26)(BillyTime! Games)</description>
 		<year>????</year>
@@ -22922,6 +22992,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns7f5d6f7234914">
+		<description>popful_mail_en_v2.0_englishlogo</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="popful_mail_en_v2.0_englishlogo.sfc" size="2097152" crc="fca1733a" sha1="7f5d6f723491423cab71b73c379f7e6aba2e18a8"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns2821ad1b9af31">
 		<description>Populous II - Trials of the Olympian Gods (J)(1993)(Imagineer)</description>
 		<year>????</year>
@@ -23439,6 +23519,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="1572864">
 				<rom name="Ranmar12.sfc" size="1572864" crc="e5b34247" sha1="299168702b8f1fb6109de481c778a8785b77be00"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns43b6eea57d3d6">
+		<description>Rastan</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Rastan.sfc" size="4194304" crc="080ce3d6" sha1="43b6eea57d3d655a22410d3e2fd8cac224d99321"/>
 			</dataarea>
 		</part>
 	</software>
@@ -39442,6 +39532,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns03140af8cf0c3">
+		<description>SUPER_TOURMALET</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="524288">
+				<rom name="SUPER_TOURMALET.sfc" size="524288" crc="0786718b" sha1="03140af8cf0c3b4191530d28b4ef126012ef0254"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snsdcc7bef486ac8">
 		<description>Super_Turrican_1_Director_39_s_Cut_PD_2022 (1)</description>
 		<year>????</year>
@@ -41209,6 +41309,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="4194816">
 				<rom name="Varndts Castle (SMW1 hack).sfc" size="4194816" crc="53486839" sha1="210ce4cea023885c09bb6e8153ec21239ed791fa"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="snsbadb117218c23">
+		<description>vector_dawn_v2.0</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="vector_dawn_v2.0.sfc" size="2097152" crc="c0c7a0bc" sha1="badb117218c2399a348be91b3a3b050adc23efac"/>
 			</dataarea>
 		</part>
 	</software>
