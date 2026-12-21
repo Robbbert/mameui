@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8158 -->
+<!-- Number of items in this list = 8165 -->
 <softwarelist name="a2600" description="a2600 loose roms">
 	<software name="a2620d41e7c06004">
 		<description>(000 - $F800) Game Select</description>
@@ -25812,6 +25812,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="a260f28c67525c16">
+		<description>Demon Attack - Deluxe Edition (2026)(Alfredtdk)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="16384">
+				<rom name="Demon Attack - Deluxe Edition (2026)(Alfredtdk).a26" size="16384" crc="ef746957" sha1="0f28c67525c169cbd5994c52a30b8392949183ca"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="a26269d188a9ede6">
 		<description>Demon Attack fix1 (SuperCharger)</description>
 		<year>????</year>
@@ -42522,6 +42532,26 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="a26c43ab196ecbb3">
+		<description>Immies &amp; Aggies (Brazil, Unl)(1983)(CCE)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="4096">
+				<rom name="Immies &amp; Aggies (Brazil, Unl)(1983)(CCE).a26" size="4096" crc="bfd8c8f9" sha1="c43ab196ecbb32b71d2bd0ac5c86ed866286415d"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="a26603b4ecc79797">
+		<description>Immies &amp; Aggies (USA, Proto)(1983)(ZiMAG)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="4096">
+				<rom name="Immies &amp; Aggies (USA, Proto)(1983)(ZiMAG).a26" size="4096" crc="86244c24" sha1="603b4ecc797972d32f2f3b8e66ebdde5aaf51a07"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="a266ce59cfdaabd6">
 		<description>Inca__s_Revenge_3.5</description>
 		<year>????</year>
@@ -47009,6 +47039,16 @@
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="16384">
 				<rom name="Keystone Kapers (1984) (Activision) (PAL) [o1].a26" size="16384" crc="0b01fc76" sha1="5d9e15402ea47188bfd7502fe9857cfb973fce29"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="a261fafe31a8b554">
+		<description>Keystone Kapers Enhanced (2026)(Alfredtdk)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Keystone Kapers Enhanced (2026)(Alfredtdk).a26" size="32768" crc="9d112b03" sha1="1fafe31a8b554d6acea3d112e3de97201694b9c8"/>
 			</dataarea>
 		</part>
 	</software>
@@ -54249,6 +54289,16 @@
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="8192">
 				<rom name="Moon Patrol (1985) (Atari) (PAL) [a1][!].a26" size="8192" crc="72ef8582" sha1="b867f98fbfed95ec7b5171edd783e7dfb62f9782"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="a266b8acd5ff335a">
+		<description>Moon Patrol Enhanced (2026)(Alfredtdk)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Moon Patrol Enhanced (2026)(Alfredtdk).a26" size="32768" crc="4426f287" sha1="6b8acd5ff335a0d1c1184b1ae71ce3181876e0c9"/>
 			</dataarea>
 		</part>
 	</software>
@@ -64802,6 +64852,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="a26cb3bb28bc4f08">
+		<description>Rubik's Cube 3-D (USA, Proto)(1982)(Atari)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="4096">
+				<rom name="Rubik's Cube 3-D (USA, Proto)(1982)(Atari).a26" size="4096" crc="47bfd42c" sha1="cb3bb28bc4f08313ea8ed9ff395ca34271d3c499"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="a269ec84fac47f40">
 		<description>Rubik's Cube 3D Demo (25-11-2002) (TJ)</description>
 		<year>????</year>
@@ -66179,6 +66239,16 @@
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="4096">
 				<rom name="secret (jumpman).a26" size="4096" crc="32b17ed9" sha1="6d6c59dafd7f94c885b70e3c654ff41cf6d1654b"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="a261914f57ab0a6f">
+		<description>Secret Agent (USA, Proto)(1983)(Data Age)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="a2600_cart">
+			<dataarea name="rom" size="4096">
+				<rom name="Secret Agent (USA, Proto)(1983)(Data Age).a26" size="4096" crc="d16c45f9" sha1="1914f57ab0a6f221f2ad344b244a3cdd7b1d991a"/>
 			</dataarea>
 		</part>
 	</software>

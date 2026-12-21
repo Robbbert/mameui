@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 4267 -->
+<!-- Number of items in this list = 4273 -->
 <softwarelist name="snes" description="snes loose roms">
 	<software name="snsd1346f1df3666">
 		<description>(demo) STRDEMO</description>
@@ -6319,6 +6319,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="3277312">
 				<rom name="Clock Tower T-Spa (2018)(Victor IlDucci).sfc" size="3277312" crc="0e7ee3de" sha1="e7e81e11215f34cd552c00bd55337219415964fa"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns8573ef8140cd2">
+		<description>Cobra's Arc EN-ES v0.6.1 (2026)(MaGic GaMes)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Cobra's Arc EN-ES v0.6.1 (2026)(MaGic GaMes).sfc" size="4194304" crc="49d484a6" sha1="8573ef8140cd201a4c1596f8aa44e86e719d7b9d"/>
 			</dataarea>
 		</part>
 	</software>
@@ -34062,6 +34072,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns9d67fde1bc37a">
+		<description>Super Digger (2026)(MaGic GaMes)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Super Digger (2026)(MaGic GaMes).sfc" size="4194304" crc="b7db83a8" sha1="9d67fde1bc37af4b8b8a5152063fbb9d5c50c002"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns8b902c70cc357">
 		<description>Super Double Dragon PLUS v0.9 (2026)(Jackic)</description>
 		<year>????</year>
@@ -39062,6 +39082,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns0a75b2bc2cd2d">
+		<description>Super Street Fighter II Turbo v1.2 (2026)(richpimp)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="8388608">
+				<rom name="Super Street Fighter II Turbo v1.2 (2026)(richpimp).sfc" size="8388608" crc="4f18b96c" sha1="0a75b2bc2cd2d8accf699689cae12716d7f57e49"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snscf31a5708a3bc">
 		<description>Super Stress Faijter II - The New Charnego's T-Spa (20xx)(Charnego Translations)</description>
 		<year>????</year>
@@ -39159,6 +39189,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="3145728">
 				<rom name="Super Variable Geo PT-BR v1.1 (2026)(FL_LOKO).sfc" size="3145728" crc="5f21cbae" sha1="03ca04b6ad1140f2cff55a52d1b94c7e20627f22"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="snscf2e0f35c9aef">
+		<description>Super Virtua Fighter (2026)(Retro Lab)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Super Virtua Fighter (2026)(Retro Lab).sfc" size="2097152" crc="662e2596" sha1="cf2e0f35c9aef2e76f1afa63c404551fa35a79b1"/>
 			</dataarea>
 		</part>
 	</software>
@@ -42649,6 +42689,26 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="Zenki (V0.9).sfc" size="2097152" crc="ef0fcb69" sha1="b5f40f320fb955996c61069919f7fa849251a4ee"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="snsb4d2f8c26d8aa">
+		<description>Zero 4 Champ RR (Japan)(1994)(Media Rings)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Zero 4 Champ RR (Japan)(1994)(Media Rings).sfc" size="2097152" crc="48e9887f" sha1="b4d2f8c26d8aac46bb56fb318084b968bfc04241"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns7f9f351c7edab">
+		<description>Zero 4 Champ RR T-Eng (2026)(lasombra49)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="3145728">
+				<rom name="Zero 4 Champ RR T-Eng (2026)(lasombra49).sfc" size="3145728" crc="11721198" sha1="7f9f351c7edabd2e2d59f3badad87b88200a2583"/>
 			</dataarea>
 		</part>
 	</software>
