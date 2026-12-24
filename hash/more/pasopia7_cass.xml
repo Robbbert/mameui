@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 54 -->
+<!-- Number of items in this list = 57 -->
 <softwarelist name="pasopia7_cass" description="pasopia7_cass loose roms">
 	<software name="pa73e2592e8c8707">
 		<description>aerial001</description>
@@ -19,6 +19,36 @@
 		<part name="cass" interface="pasopia7_cass">
 			<dataarea name="cass" size="3660258">
 				<rom name="aerial002.wav" size="3660258" crc="6bbeb21d" sha1="73c066f5cc93d2f9535b07924cc1d3fe683872be"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="pa7d2e907ad4dde6">
+		<description>akarui noen</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="pasopia7_cass">
+			<dataarea name="cass" size="4070572">
+				<rom name="akarui noen.wav" size="4070572" crc="92ca1ee8" sha1="d2e907ad4dde6c9a5e5a87bf96b5c50d361f7c8f"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="pa7398e878ce9a35">
+		<description>alphos</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="pasopia7_cass">
+			<dataarea name="cass" size="6947322">
+				<rom name="alphos.wav" size="6947322" crc="91a14b84" sha1="398e878ce9a35b31cf55057a191d20a460353e69"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="pa721e5fe0569e25">
+		<description>ame no hi wa oisogashi</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="pasopia7_cass">
+			<dataarea name="cass" size="3618652">
+				<rom name="ame no hi wa oisogashi.wav" size="3618652" crc="05d0c079" sha1="21e5fe0569e2591ef9f26f6954ca3fd37c4a7724"/>
 			</dataarea>
 		</part>
 	</software>

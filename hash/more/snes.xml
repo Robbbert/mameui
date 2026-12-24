@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 4280 -->
+<!-- Number of items in this list = 4281 -->
 <softwarelist name="snes" description="snes loose roms">
 	<software name="snsd1346f1df3666">
 		<description>(demo) STRDEMO</description>
@@ -24879,6 +24879,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="4194304">
 				<rom name="Seiken Densetsu 3 (J) [tr Po_pre-semi-alpha_Hexagon].sfc" size="4194304" crc="49077f29" sha1="82f575545706b5f05410406ba149f484de975928"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns209c55fd2a8d7">
+		<description>Seiken Densetsu 3 (J)(1995)(Squaresoft)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Seiken Densetsu 3 (J)(1995)(Squaresoft).sfc" size="4194304" crc="863ed0b8" sha1="209c55fd2a8d7963905e3048b7d40094d6bea965"/>
 			</dataarea>
 		</part>
 	</software>
