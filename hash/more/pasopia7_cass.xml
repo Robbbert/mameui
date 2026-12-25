@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 61 -->
+<!-- Number of items in this list = 64 -->
 <softwarelist name="pasopia7_cass" description="pasopia7_cass loose roms">
 	<software name="pa73e2592e8c8707">
 		<description>aerial001</description>
@@ -299,6 +299,36 @@
 		<part name="cass" interface="pasopia7_cass">
 			<dataarea name="cass" size="4968392">
 				<rom name="door door.wav" size="4968392" crc="d2d10ab6" sha1="0ba01de1bd672861e129a508ea7b8810d1dfc175"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="pa7cc5ce65a4ffe4">
+		<description>field wars</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="pasopia7_cass">
+			<dataarea name="cass" size="5944232">
+				<rom name="field wars.wav" size="5944232" crc="53f452f6" sha1="cc5ce65a4ffe4cafedec851983f2c84fa5773787"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="pa71c547c488b0b5">
+		<description>fruits paradise</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="pasopia7_cass">
+			<dataarea name="cass" size="5289582">
+				<rom name="fruits paradise.wav" size="5289582" crc="b0c3bee6" sha1="1c547c488b0b50ca2ac4e6d2d6e3f70b2a13ab26"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="pa774f28e21e6f07">
+		<description>hitsuji yai</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="pasopia7_cass">
+			<dataarea name="cass" size="3837482">
+				<rom name="hitsuji yai.wav" size="3837482" crc="219bf296" sha1="74f28e21e6f075830913d278c8a7ba1abe76d783"/>
 			</dataarea>
 		</part>
 	</software>

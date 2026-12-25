@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 11011 -->
+<!-- Number of items in this list = 11012 -->
 <softwarelist name="nes" description="nes loose roms">
 	<software name="nesaf690847c0e39">
 		<description>'89 Dennou Kyuusei Uranai (J) [!]</description>
@@ -37729,6 +37729,16 @@
 		<part name="cart" interface="nes_cart">
 			<dataarea name="rom" size="393232">
 				<rom name="Gremlins 2 - The New Batch (USA).nes" size="393232" crc="23495535" sha1="51f5b4dc51e4aedc1399011a262798b066345abd"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="nesc4b325e13cebd">
+		<description>Grime 6502 (NES)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="nes_cart">
+			<dataarea name="rom" size="16400">
+				<rom name="Grime 6502 (NES).nes" size="16400" crc="ff7fc26e" sha1="c4b325e13cebdab1618d4a97419aa1c7591f3782"/>
 			</dataarea>
 		</part>
 	</software>

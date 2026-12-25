@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 779 -->
+<!-- Number of items in this list = 781 -->
 <softwarelist name="msx_cart" description="msx_cart loose roms">
 	<software name="msxc958dab6f5638">
 		<description>(demo)Comando Tracer (1989)(Dinamic)</description>
@@ -2729,6 +2729,26 @@
 		<part name="cart" interface="msx_cart">
 			<dataarea name="rom" size="32768">
 				<rom name="GRIEL'S QUEST FOR THE SANGRAAL.rom" size="32768" crc="cf248c33" sha1="4785fafdef83b62103c9d3feeed582785b2e5189"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="msxd0669be8f2a76">
+		<description>Grime Z80 (MSX)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="msx_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Grime Z80 (MSX).rom" size="32768" crc="ea52bc34" sha1="d0669be8f2a765b91fbe7baf4a12431ef7fa2fc6"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="msx1dc403b8cb1e8">
+		<description>Grime Z80 (MSX2)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="msx_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Grime Z80 (MSX2).rom" size="32768" crc="1f0d7555" sha1="1dc403b8cb1e8958f4455ee640eb31bd296ef290"/>
 			</dataarea>
 		</part>
 	</software>

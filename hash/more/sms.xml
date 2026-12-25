@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 613 -->
+<!-- Number of items in this list = 614 -->
 <softwarelist name="sms" description="sms loose roms">
 	<software name="sms5d3447944b3fc">
 		<description>(demo)Battle Squadron - Highscore Tune (2024-03-27)(Kagesan)</description>
@@ -2169,6 +2169,16 @@
 		<part name="cart" interface="sms_cart">
 			<dataarea name="rom" size="131072">
 				<rom name="Green Beret Remake (2022)(MikGames).sms" size="131072" crc="529172bd" sha1="2e89689a6b67438bec09897203d9fb7debbfbdc3"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="smsf4a7048a4896d">
+		<description>Grime Z80 (Sega Master)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="sms_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Grime Z80 (Sega Master).sms" size="32768" crc="6664c3d5" sha1="f4a7048a4896db21d94da06951963376ec579ab3"/>
 			</dataarea>
 		</part>
 	</software>

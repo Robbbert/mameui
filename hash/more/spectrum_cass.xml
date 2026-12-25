@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8261 -->
+<!-- Number of items in this list = 8267 -->
 <softwarelist name="spectrum_cass" description="spectrum_cass loose roms">
 	<software name="zxs54eb2ea1cbe49">
 		<description>(demo)63 BIT 3 (19xx)(-)</description>
@@ -24032,6 +24032,26 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxsf79d8e4671e97">
+		<description>ERIS 37 - Act 1 EN 128K (2026)(Glav Software)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="114440">
+				<rom name="ERIS 37 - Act 1 EN 128K (2026)(Glav Software).tap" size="114440" crc="2829e2b0" sha1="f79d8e4671e97bfd065fc7771333eddb265360d2"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs8c568d9aa5590">
+		<description>ERIS 37 - Act 1 ES 128K (2026)(Glav Software)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="114602">
+				<rom name="ERIS 37 - Act 1 ES 128K (2026)(Glav Software).tap" size="114602" crc="3d4e7d53" sha1="8c568d9aa559009011acbc0577453523a5db6ae0"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxsf80c26869ba29">
 		<description>Escalera, La EN 48K (2024)(Fitosoft)</description>
 		<year>????</year>
@@ -24673,12 +24693,12 @@
 		</part>
 	</software>
 	<software name="zxs798e37dd1c764">
-		<description>Exolon - Zikimad Edition 48K-128K (2026)(ZikiTrake)</description>
+		<description>Exolon - Zikimad Edition 48K-128K (2026)(Zikimad)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="43507">
-				<rom name="Exolon - Zikimad Edition 48K-128K (2026)(ZikiTrake).tap" size="43507" crc="4b0930d9" sha1="798e37dd1c764b736767d2a1021182f43369fc37"/>
+				<rom name="Exolon - Zikimad Edition 48K-128K (2026)(Zikimad).tap" size="43507" crc="4b0930d9" sha1="798e37dd1c764b736767d2a1021182f43369fc37"/>
 			</dataarea>
 		</part>
 	</software>
@@ -24989,6 +25009,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="47828">
 				<rom name="FA Cup Football (1987)(Virgin Games).tap" size="47828" crc="57ffc870" sha1="cd34812a9ef5c847e4beb71dfeb6d904a8141bae"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsfc2c0584f62fb">
+		<description>Fable Devil 128K (2026)(Shrek128)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="24698">
+				<rom name="Fable Devil 128K (2026)(Shrek128).tap" size="24698" crc="4d5cf8bb" sha1="fc2c0584f62fb62c9eea8bef3fe76ae7fada98db"/>
 			</dataarea>
 		</part>
 	</software>
@@ -30092,6 +30122,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxs46b7dc01dd59c">
+		<description>Grime Z80 (ZX Spectrum)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="6456">
+				<rom name="Grime Z80 (ZX Spectrum).tap" size="6456" crc="82bebff7" sha1="46b7dc01dd59c83a505051a4fb91944f06b44a4d"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxsef07c37d256c3">
 		<description>Ground Attack (1982)(Silversoft)</description>
 		<year>????</year>
@@ -30973,12 +31013,12 @@
 		</part>
 	</software>
 	<software name="zxs371a2d64e5b45">
-		<description>Hard Hat Mack v1.0.1 48K (2026)(ZikiTrake)</description>
+		<description>Hard Hat Mack v1.0.1 48K (2026)(Zikimad)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="48497">
-				<rom name="Hard Hat Mack v1.0.1 48K (2026)(ZikiTrake).tap" size="48497" crc="d78f9b65" sha1="371a2d64e5b454e1b8503a7d5fa51c592c1e431c"/>
+				<rom name="Hard Hat Mack v1.0.1 48K (2026)(Zikimad).tap" size="48497" crc="d78f9b65" sha1="371a2d64e5b454e1b8503a7d5fa51c592c1e431c"/>
 			</dataarea>
 		</part>
 	</software>
@@ -31589,6 +31629,26 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="131173">
 				<rom name="Hero Quest - Return of the Witch Lord (1991)(Gremlin Graphics).tap" size="131173" crc="65141180" sha1="f6bc567612efc3e87f7bf529c230dcafd54adbdf"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs313763b8cea46">
+		<description>HERO ZX v1.1.1 128K (2026)(Borkoran)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="112857">
+				<rom name="HERO ZX v1.1.1 128K (2026)(Borkoran).tzx" size="112857" crc="82e3b984" sha1="313763b8cea46ab2860e9bd0090978b9ab32c9c7"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsa62a70b4be83b">
+		<description>HERO ZX v1.1.1 48K (2026)(Borkoran)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="49056">
+				<rom name="HERO ZX v1.1.1 48K (2026)(Borkoran).tzx" size="49056" crc="fe6d8278" sha1="a62a70b4be83b056e1a373286d386bc7b9cf0161"/>
 			</dataarea>
 		</part>
 	</software>

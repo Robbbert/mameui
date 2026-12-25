@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 4281 -->
+<!-- Number of items in this list = 4282 -->
 <softwarelist name="snes" description="snes loose roms">
 	<software name="snsd1346f1df3666">
 		<description>(demo) STRDEMO</description>
@@ -12829,6 +12829,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="greenlandgrove (SMW1 Hack).sfc" size="2097152" crc="e2febcfe" sha1="aa6c2a9c8879197d336246770edcc09046118bd7"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns7c95af05d1477">
+		<description>Grime 6502 (SNES)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Grime 6502 (SNES).sfc" size="32768" crc="bb9c1292" sha1="7c95af05d1477da1312a8ba4b8c9ca2e6e7b11bd"/>
 			</dataarea>
 		</part>
 	</software>

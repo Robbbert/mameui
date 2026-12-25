@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 211 -->
+<!-- Number of items in this list = 212 -->
 <softwarelist name="pce" description="pce loose roms">
 	<software name="pced2c0810daa69a">
 		<description>(demo)After Burner II Audio Demo (19xx)(-)[p](sound-only)</description>
@@ -1289,6 +1289,16 @@
 		<part name="cart" interface="pce_cart">
 			<dataarea name="rom" size="262144">
 				<rom name="Greyscale Mode Test for PCE by by Chris Covell (PD).pce" size="262144" crc="25989ada" sha1="133d3010faac0ef04c5eaa4a48b8fab4f5a5bcb4"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="pceae0bad8c60896">
+		<description>Grime 6502 (PC Engine)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="pce_cart">
+			<dataarea name="rom" size="8192">
+				<rom name="Grime 6502 (PC Engine).pce" size="8192" crc="b694d8ec" sha1="ae0bad8c608961f3d317dc9cc7d1bc904009046d"/>
 			</dataarea>
 		</part>
 	</software>

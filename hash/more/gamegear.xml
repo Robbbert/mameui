@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 111 -->
+<!-- Number of items in this list = 112 -->
 <softwarelist name="gamegear" description="gamegear loose roms">
 	<software name="gg83cd03408dc850">
 		<description>Aerial Mini (2023)(Inufuto)</description>
@@ -409,6 +409,16 @@
 		<part name="cart" interface="gamegear_cart">
 			<dataarea name="rom" size="1048576">
 				<rom name="godzilla - kaijuu daishingeki (english translation).gg" size="1048576" crc="fc0ac103" sha1="e8a5faea43604f05a7ded6c0b8843c9d8a07e202"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gg5180aae067b2d6">
+		<description>Grime Z80 (Game Gear)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="gamegear_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Grime Z80 (Game Gear).gg" size="32768" crc="cd642a93" sha1="5180aae067b2d69c97e897507139ed1703a4178d"/>
 			</dataarea>
 		</part>
 	</software>
