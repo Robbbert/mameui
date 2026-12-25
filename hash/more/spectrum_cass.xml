@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8257 -->
+<!-- Number of items in this list = 8261 -->
 <softwarelist name="spectrum_cass" description="spectrum_cass loose roms">
 	<software name="zxs54eb2ea1cbe49">
 		<description>(demo)63 BIT 3 (19xx)(-)</description>
@@ -6049,6 +6049,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="40061">
 				<rom name="Angry Birds - Opposition (2016)(kas29).tap" size="40061" crc="6f8373d9" sha1="4bc77eaedeaa5395a6fb8e3319de0c0f1fb5f24b"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsc1da313f1e312">
+		<description>Anillos Perdidos, Los ES v1.1 128K (2026)(TXArlyBoy Games)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="88041">
+				<rom name="Anillos Perdidos, Los ES v1.1 128K (2026)(TXArlyBoy Games).tap" size="88041" crc="ff85b19b" sha1="c1da313f1e312354ef6858cfc4e3f4664217e8a9"/>
 			</dataarea>
 		</part>
 	</software>
@@ -12562,6 +12572,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxsd6faffac35e79">
+		<description>British Bob 48K-128K (2026)(FlunkyRetro &amp; Claude AI)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="39860">
+				<rom name="British Bob 48K-128K (2026)(FlunkyRetro &amp; Claude AI).tap" size="39860" crc="d79dd373" sha1="d6faffac35e796da31d49b63cf4a7b80cdebd7b1"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxs0648e99a96172">
 		<description>Bronx (1990)(Animagic)(Sp)</description>
 		<year>????</year>
@@ -15789,6 +15809,26 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="33143">
 				<rom name="Classic Arcadia 2 (1992)(Alternative Software)(Side A)[a].tzx" size="33143" crc="02eeaf23" sha1="65f19761346681ac97c07725c96e2ad8bfe37f4a"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsdde42645a1735">
+		<description>Claudies Claw - Christmas Ed. 48K (2026)(KTN Software)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="22008">
+				<rom name="Claudies Claw - Christmas Ed. 48K (2026)(KTN Software).tzx" size="22008" crc="dcb69e7f" sha1="dde42645a173595b0e38ae2cb07d47d6b4b2ef3e"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsfa9b9364026f6">
+		<description>Claudies Claw 48K (2026)(KTN Software)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="20949">
+				<rom name="Claudies Claw 48K (2026)(KTN Software).tzx" size="20949" crc="159e0556" sha1="fa9b9364026f671e575f8a0fe13917b915a91f52"/>
 			</dataarea>
 		</part>
 	</software>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 608 -->
+<!-- Number of items in this list = 613 -->
 <softwarelist name="sms" description="sms loose roms">
 	<software name="sms5d3447944b3fc">
 		<description>(demo)Battle Squadron - Highscore Tune (2024-03-27)(Kagesan)</description>
@@ -1303,12 +1303,12 @@
 		</part>
 	</software>
 	<software name="sms73d6f05c66037">
-		<description>datastorm</description>
+		<description>Data Storm (2016)(haroldo-ok)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cart" interface="sms_cart">
 			<dataarea name="rom" size="32768">
-				<rom name="datastorm.sms" size="32768" crc="37b775d6" sha1="73d6f05c6603723ff49ff4925be405ab417c32cb"/>
+				<rom name="Data Storm (2016)(haroldo-ok).sms" size="32768" crc="37b775d6" sha1="73d6f05c6603723ff49ff4925be405ab417c32cb"/>
 			</dataarea>
 		</part>
 	</software>
@@ -1429,6 +1429,16 @@
 		<part name="cart" interface="sms_cart">
 			<dataarea name="rom" size="49152">
 				<rom name="Draconic Throne MSX2SMS Hack.sms" size="49152" crc="aac67ba4" sha1="d1135add06d1296e36096cec3ab408a69abaad14"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sms9409bd34b27a7">
+		<description>Dragon Blaster (2026)(haroldo-ok)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="sms_cart">
+			<dataarea name="rom" size="147456">
+				<rom name="Dragon Blaster (2026)(haroldo-ok).sms" size="147456" crc="6e44aa43" sha1="9409bd34b27a7c7f0fe1f13666c913fd4c14164b"/>
 			</dataarea>
 		</part>
 	</software>
@@ -2372,6 +2382,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sms6e5226fae10ab">
+		<description>Hyper Valley v4 (2026)(Bad Computer)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="sms_cart">
+			<dataarea name="rom" size="32768">
+				<rom name="Hyper Valley v4 (2026)(Bad Computer).sms" size="32768" crc="caa7fdb5" sha1="6e5226fae10ab84777bc0a6088585fb6a2b4edd0"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sms552fa36607e82">
 		<description>Ice Force (2021)(Alex1975Br)</description>
 		<year>????</year>
@@ -2479,6 +2499,16 @@
 		<part name="cart" interface="sms_cart">
 			<dataarea name="rom" size="49152">
 				<rom name="Juno First MSX2SMS Hack.sms" size="49152" crc="b0803ee8" sha1="60eeb7183314bdc038fa9301545a5df0a2fbf46a"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="smsa91a7a5bff52b">
+		<description>Juno First v1.4.2 (2026)(haroldo-ok)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="sms_cart">
+			<dataarea name="rom" size="65536">
+				<rom name="Juno First v1.4.2 (2026)(haroldo-ok).sms" size="65536" crc="376618f5" sha1="a91a7a5bff52b26a721117f49407ce0bb9d237ce"/>
 			</dataarea>
 		</part>
 	</software>
@@ -3362,6 +3392,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sms37e9ec3eadf98">
+		<description>Ms. Nam-Pac v0.5 (2026)(jordi)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="sms_cart">
+			<dataarea name="rom" size="65536">
+				<rom name="Ms. Nam-Pac v0.5 (2026)(jordi).sms" size="65536" crc="ab01aac3" sha1="37e9ec3eadf98b856e15379f16d75d1af6924c03"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sms1930f10ad49a4">
 		<description>Ms. Pac-Man Classic v1.02 (2024)(xfixium)</description>
 		<year>????</year>
@@ -3393,12 +3433,12 @@
 		</part>
 	</software>
 	<software name="sms2e9cceec6c872">
-		<description>NanoWars8k v0.7 (2006)(haroldoop)</description>
+		<description>NanoWars8k v0.7 (2006)(haroldo-ok)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cart" interface="sms_cart">
 			<dataarea name="rom" size="32768">
-				<rom name="NanoWars8k v0.7 (2006)(haroldoop).sms" size="32768" crc="a06d065c" sha1="2e9cceec6c872dc988236c96618225e953c4d794"/>
+				<rom name="NanoWars8k v0.7 (2006)(haroldo-ok).sms" size="32768" crc="a06d065c" sha1="2e9cceec6c872dc988236c96618225e953c4d794"/>
 			</dataarea>
 		</part>
 	</software>
@@ -4552,6 +4592,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="smseb5391630b5ac">
+		<description>SCARF (2026)(Foko Games)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="sms_cart">
+			<dataarea name="rom" size="524288">
+				<rom name="SCARF (2026)(Foko Games).sms" size="524288" crc="7a8297f9" sha1="eb5391630b5acebd5980c489a3ad189db590c9db"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="smsd44da06646814">
 		<description>Scarlet 7 (TW)</description>
 		<year>????</year>
@@ -4993,12 +5043,12 @@
 		</part>
 	</software>
 	<software name="smsb42c99528c9f8">
-		<description>Stalactites v0.7 (2026)(haroldoop)</description>
+		<description>Stalactites v0.7 (2026)(haroldo-ok)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cart" interface="sms_cart">
 			<dataarea name="rom" size="32768">
-				<rom name="Stalactites v0.7 (2026)(haroldoop).sms" size="32768" crc="f28cd77c" sha1="b42c99528c9f8dd969a2a458a437713bbe06ba1f"/>
+				<rom name="Stalactites v0.7 (2026)(haroldo-ok).sms" size="32768" crc="f28cd77c" sha1="b42c99528c9f8dd969a2a458a437713bbe06ba1f"/>
 			</dataarea>
 		</part>
 	</software>
@@ -5073,12 +5123,12 @@
 		</part>
 	</software>
 	<software name="smsc72f2c608f0bd">
-		<description>Sub Rescue v0.3 (2021)(haroldoop)</description>
+		<description>Sub Rescue v0.3 (2021)(haroldo-ok)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cart" interface="sms_cart">
 			<dataarea name="rom" size="32768">
-				<rom name="Sub Rescue v0.3 (2021)(haroldoop).sms" size="32768" crc="06a41efd" sha1="c72f2c608f0bd73bc8c77aa55060abcdf0d943de"/>
+				<rom name="Sub Rescue v0.3 (2021)(haroldo-ok).sms" size="32768" crc="06a41efd" sha1="c72f2c608f0bd73bc8c77aa55060abcdf0d943de"/>
 			</dataarea>
 		</part>
 	</software>
