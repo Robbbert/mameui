@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 2280 -->
+<!-- Number of items in this list = 2296 -->
 <softwarelist name="megadriv" description="megadriv loose roms">
 	<software name="gen27dbe96f5478e">
 		<description>(demo)akira (prototype)</description>
@@ -3402,6 +3402,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen549221dd41272">
+		<description>After the War v1.4 (2026)(JJ Arcade)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="After the War v1.4 (2026)(JJ Arcade).bin" size="4194304" crc="9abd015c" sha1="549221dd41272ae0ea02451f1b157413f597f182"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen70fc009732c29">
 		<description>Air Diver (USA)</description>
 		<year>????</year>
@@ -3439,6 +3449,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="262144">
 				<rom name="Alex Kidd in the enchanted castle(FR).bin" size="262144" crc="f33b1fe1" sha1="6c1fd9b05183b1b8683fc946bac235319541528e"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen3a7e16032d6e0">
+		<description>Alfie - A Cat's Journey (2026)(Charlin99)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="262144">
+				<rom name="Alfie - A Cat's Journey (2026)(Charlin99).bin" size="262144" crc="61a602d2" sha1="3a7e16032d6e09a2022522298c9be166ca8a56ee"/>
 			</dataarea>
 		</part>
 	</software>
@@ -4952,6 +4972,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen3b0b7ab039cb0">
+		<description>Bonk's Revenge (2026)(TaradinoC)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4112896">
+				<rom name="Bonk's Revenge (2026)(TaradinoC).bin" size="4112896" crc="e4b57e9a" sha1="3b0b7ab039cb00c23f1accc0321c0f2d0f612c62"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gena2be592c875ac">
 		<description>Bonkers (USA, Europe)</description>
 		<year>????</year>
@@ -6389,6 +6419,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="262144">
 				<rom name="Double Snake v1.32 (2026)(Zaka).bin" size="262144" crc="0e1c759e" sha1="9ab56d66140e28a9827ebdf65e2cb106011db318"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="genf9617b5ba2501">
+		<description>Downforce EX v1.2 (2026)(Carrot)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Downforce EX v1.2 (2026)(Carrot).bin" size="4194304" crc="06410ac9" sha1="f9617b5ba25012d916ade4faf7163c99b5de277c"/>
 			</dataarea>
 		</part>
 	</software>
@@ -8302,6 +8342,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="genabc1d3794c532">
+		<description>Gravity Defied v1.0.1 (2026)(TZAR)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Gravity Defied v1.0.1 (2026)(TZAR).bin" size="2097152" crc="3e5a765b" sha1="abc1d3794c5328da95a4d75f86d6848f52a1c8bc"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gend2fdabd8f2e0b">
 		<description>Great Circus Mystery Starring Mickey &amp; Minnie, The - Widescreen v1.1 (2025)(bankbank)</description>
 		<year>????</year>
@@ -8439,6 +8489,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="gunstar heroes (T-Chi).bin" size="2097152" crc="a046c36e" sha1="d84f0cbcf76d8d007868b0de95ded38ba1ff0079"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen104e183a23c00">
+		<description>Gyruss - Arcade Conversion v2.0 (2026)(ShinobiZ)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Gyruss - Arcade Conversion v2.0 (2026)(ShinobiZ).bin" size="1048576" crc="cc894c63" sha1="104e183a23c00af28192028bd75e941644eb72ed"/>
 			</dataarea>
 		</part>
 	</software>
@@ -11562,26 +11622,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="genfe9ec21bd206a">
-		<description>Ma Jiang Qing Ren - Ji Ma Jiang Zhi (Taiwan)(Unl)(1995)(Creaton Softech)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="megadriv_cart">
-			<dataarea name="rom" size="1048576">
-				<rom name="Ma Jiang Qing Ren - Ji Ma Jiang Zhi (Taiwan)(Unl)(1995)(Creaton Softech).bin" size="1048576" crc="ddd02ba4" sha1="fe9ec21bd206ad1a178c54a2fee80b553c478fc4"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="gen80d0635083351">
-		<description>Ma Jiang Qing Ren - Ji Ma Jiang Zhi (Taiwan, Alt)(Unl)(1995)(Creaton Softech)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="megadriv_cart">
-			<dataarea name="rom" size="1048576">
-				<rom name="Ma Jiang Qing Ren - Ji Ma Jiang Zhi (Taiwan, Alt)(Unl)(1995)(Creaton Softech).bin" size="1048576" crc="f6c2cff2" sha1="80d0635083351f62e708538d4b31278d07170a73"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="gen5318036a0b985">
 		<description>MADDEN2007(AFC)e</description>
 		<year>????</year>
@@ -13092,6 +13132,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen00002dcddb282">
+		<description>Mr. Do! Collection - Arcade Conversion (2026)(ShinobiZ)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Mr. Do! Collection - Arcade Conversion (2026)(ShinobiZ).bin" size="2097152" crc="14df536d" sha1="00002dcddb28247b7e0c0d5ff26748b4251d4d18"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen1b0a68c85649c">
 		<description>Mr. Nutz (Europe)</description>
 		<year>????</year>
@@ -13542,6 +13592,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gend9e9b40c5813d">
+		<description>Operation Alexandra MD M3 (2026)(KAPitostes)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="917504">
+				<rom name="Operation Alexandra MD M3 (2026)(KAPitostes).bin" size="917504" crc="53063755" sha1="d9e9b40c5813d7296c1e932afca22fbb9ee5fa7f"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="genf8cba37d3c48c">
 		<description>Out of the Vortex (Proto)(1995-2022)</description>
 		<year>????</year>
@@ -13633,12 +13693,12 @@
 		</part>
 	</software>
 	<software name="gen8d5ac3fbebe0d">
-		<description>Pak Pak Monster v101 (2026)(NK Soft)</description>
+		<description>Pak Pak Monster v1.0.1 (2026)(NK Soft)</description>
 		<year>????</year>
 		<publisher>unknown</publisher>
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="655360">
-				<rom name="Pak Pak Monster v101 (2026)(NK Soft).bin" size="655360" crc="675510b1" sha1="8d5ac3fbebe0da787c7c874d6dcf17a6374c6aeb"/>
+				<rom name="Pak Pak Monster v1.0.1 (2026)(NK Soft).bin" size="655360" crc="675510b1" sha1="8d5ac3fbebe0da787c7c874d6dcf17a6374c6aeb"/>
 			</dataarea>
 		</part>
 	</software>
@@ -13802,6 +13862,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gend295fbc71660d">
+		<description>Papi Commando (2015)(Studio Vetea)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="3466596">
+				<rom name="Papi Commando (2015)(Studio Vetea).bin" size="3466596" crc="ec16d540" sha1="d295fbc71660d2686083bcf2715625fa6a15fa66"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="genf579b9dd819a4">
 		<description>Papi Commando - Second Blood (2020)(Studio Vetea)</description>
 		<year>????</year>
@@ -13809,16 +13879,6 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="2898250">
 				<rom name="Papi Commando - Second Blood (2020)(Studio Vetea).bin" size="2898250" crc="be7716af" sha1="f579b9dd819a496dab30884a8348f225ee46bb3b"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="gend295fbc71660d">
-		<description>Papi Commando MD (2015)(Studio Vetea)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="megadriv_cart">
-			<dataarea name="rom" size="3466596">
-				<rom name="Papi Commando MD (2015)(Studio Vetea).bin" size="3466596" crc="ec16d540" sha1="d295fbc71660d2686083bcf2715625fa6a15fa66"/>
 			</dataarea>
 		</part>
 	</software>
@@ -13842,6 +13902,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen1290f2a3bce84">
+		<description>Papi Commando Remix (2018)(Studio Vetea)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="3698576">
+				<rom name="Papi Commando Remix (2018)(Studio Vetea).bin" size="3698576" crc="d15c6391" sha1="1290f2a3bce84db8e0fa72b4575047a90ab7eca2"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gende79298c118bc">
 		<description>Papi Commando Remix Deluxe (2020)(Studio Vetea)</description>
 		<year>????</year>
@@ -13849,16 +13919,6 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="3830164">
 				<rom name="Papi Commando Remix Deluxe (2020)(Studio Vetea).bin" size="3830164" crc="6c8ee0b0" sha1="de79298c118bc7fa38232871bfd549f4d5bacdcb"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="gen1290f2a3bce84">
-		<description>Papi Commando Remix MD (2018)(Studio Vetea)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="megadriv_cart">
-			<dataarea name="rom" size="3698576">
-				<rom name="Papi Commando Remix MD (2018)(Studio Vetea).bin" size="3698576" crc="d15c6391" sha1="1290f2a3bce84db8e0fa72b4575047a90ab7eca2"/>
 			</dataarea>
 		</part>
 	</software>
@@ -14412,6 +14472,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gend6b1aa51521fd">
+		<description>Prehistorik MD v1.1 (2026)(ShinobiZ)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="3310784">
+				<rom name="Prehistorik MD v1.1 (2026)(ShinobiZ).bin" size="3310784" crc="8a8d315b" sha1="d6b1aa51521fdb3d812d22c06084ce8739d85a64"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen18fc82ae49948">
 		<description>primal rage (usa, europe)</description>
 		<year>????</year>
@@ -14669,6 +14739,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="524288">
 				<rom name="PuzzuL SwaP - Rev. 02 (2023-24)(GF64).bin" size="524288" crc="4e1660f2" sha1="b18d1de937310bd7cc7c8ca0d55b70f105834dac"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="genfaa705695a324">
+		<description>Q-bert Collection - Arcade Conversion (2026)(ShinobiZ)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Q-bert Collection - Arcade Conversion (2026)(ShinobiZ).bin" size="2097152" crc="f88f13d9" sha1="faa705695a32495ce4ad266f1c6275018125d732"/>
 			</dataarea>
 		</part>
 	</software>
@@ -15382,6 +15462,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gend1cf6b8c9a7ef">
+		<description>Rudolf - First Blood (2026)(RasterJack)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Rudolf - First Blood (2026)(RasterJack).bin" size="4194304" crc="c47ff478" sha1="d1cf6b8c9a7efc7ad35cb001682d099f067b61ae"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen4fe159b0ec7e8">
 		<description>Runes (2020)(Cannibal Cat)</description>
 		<year>????</year>
@@ -15902,6 +15992,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen707c8a6e3095b">
+		<description>Shadow Dancer - Arcade Deluxe R34 (2026)(Hen Rain)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="8388608">
+				<rom name="Shadow Dancer - Arcade Deluxe R34 (2026)(Hen Rain).bin" size="8388608" crc="5505651e" sha1="707c8a6e3095b43c8a306790730f138fbe8efcd5"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="genb68fba0317e72">
 		<description>Shadow Dancer - The Secret of Shinobi (W) [T+Fre_terminus]</description>
 		<year>????</year>
@@ -16349,6 +16449,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="1048576">
 				<rom name="Side Pocket (USA).bin" size="1048576" crc="8b0d72f8" sha1="233f98da0a843d22455b30d67e9a596b357b2d6b"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="genec2704f65d08e">
+		<description>SilkWorm - Arcade Conversion v1.3 (2026)(ShinobiZ)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="3413600">
+				<rom name="SilkWorm - Arcade Conversion v1.3 (2026)(ShinobiZ).bin" size="3413600" crc="3527bd8e" sha1="ec2704f65d08ecb5d45705a714c5b1c2c6d517e8"/>
 			</dataarea>
 		</part>
 	</software>
@@ -19152,6 +19262,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen018daf88db41b">
+		<description>Space Harrier - Arcade Conversion (2026)(ShinobiZ)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4173172">
+				<rom name="Space Harrier - Arcade Conversion (2026)(ShinobiZ).bin" size="4173172" crc="1a6b4a99" sha1="018daf88db41bb91a9ecfcb155bef9cd76d8eb1f"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="gen659f99eaf563e">
 		<description>Space Invaders '91 (USA)</description>
 		<year>????</year>
@@ -19802,6 +19922,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="gen9f578f8c8bc9b">
+		<description>Stunt Car Racer (2026)(ShinobiZ)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Stunt Car Racer (2026)(ShinobiZ).bin" size="4194304" crc="85d4c4fb" sha1="9f578f8c8bc9b9300e17eb659ddb70cd7fb28046"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="genfd66081727b1b">
 		<description>Submarine Attack (2025)(Camden Town Games)</description>
 		<year>????</year>
@@ -20449,6 +20579,16 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="524288">
 				<rom name="Target Earth (USA).smd" size="524288" crc="85691cde" sha1="cf5ef174fd63b0def0f8a1a16b8daf1ab2106d07"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen5d15e31418a6c">
+		<description>Tarzan MD (2026)(Silicon Forge)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="393216">
+				<rom name="Tarzan MD (2026)(Silicon Forge).bin" size="393216" crc="db64ce52" sha1="5d15e31418a6c16068f3373426d62a43041b8c4c"/>
 			</dataarea>
 		</part>
 	</software>
@@ -21909,6 +22049,26 @@
 		<part name="cart" interface="megadriv_cart">
 			<dataarea name="rom" size="2359296">
 				<rom name="Virtua Fish (World) (v1.0) (Aftermarket) (Unl).md" size="2359296" crc="dc0f4aa9" sha1="1fb2556142610d49282dc19127e7ac8b6a06901c"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="gen5b29f0f477e22">
+		<description>Virtua Racing Remastered - classic HUD v1.0.0 (2026)(LudoAnalisis Crucial)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Virtua Racing Remastered - classic HUD v1.0.0 (2026)(LudoAnalisis Crucial).bin" size="2097152" crc="b53c4485" sha1="5b29f0f477e22b67a50c467c8e653ad19d1c90e8"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="genc14f8efe63ed2">
+		<description>Virtua Racing Remastered - new HUD v1.0.0 (2026)(LudoAnalisis Crucial)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="megadriv_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Virtua Racing Remastered - new HUD v1.0.0 (2026)(LudoAnalisis Crucial).bin" size="2097152" crc="da06c351" sha1="c14f8efe63ed2cd6e60e0f07ecec362d4167b671"/>
 			</dataarea>
 		</part>
 	</software>

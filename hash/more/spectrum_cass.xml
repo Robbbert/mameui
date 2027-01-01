@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8267 -->
+<!-- Number of items in this list = 8270 -->
 <softwarelist name="spectrum_cass" description="spectrum_cass loose roms">
 	<software name="zxs54eb2ea1cbe49">
 		<description>(demo)63 BIT 3 (19xx)(-)</description>
@@ -10662,6 +10662,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxsbc60791430446">
+		<description>Black Lamp 48K-128K (1988)(Firebird Software)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="55563">
+				<rom name="Black Lamp 48K-128K (1988)(Firebird Software).tzx" size="55563" crc="a62351ab" sha1="bc60791430446fc4ee927ac893dd2b2f516888f1"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxse3624c546ed71">
 		<description>Black Magic (1987)(US Gold Ltd)</description>
 		<year>????</year>
@@ -12339,6 +12349,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="3721">
 				<rom name="Brainwaves (19xx)(-).tap" size="3721" crc="516eb999" sha1="98afe7aca5e9773c01c91b13ce7208922ee668b6"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs99fd55d0428b0">
+		<description>Bramble's Gift Run 48K-AY (2026)(Last Token Games)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="21179">
+				<rom name="Bramble's Gift Run 48K-AY (2026)(Last Token Games).tzx" size="21179" crc="b0cc9ca4" sha1="99fd55d0428b06ca4429fde9b696f65ea827f92a"/>
 			</dataarea>
 		</part>
 	</software>
@@ -16159,6 +16179,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="31418">
 				<rom name="COINZ are mine 48K-128K (2023)(Drunk Fly).tap" size="31418" crc="1c0f1177" sha1="87a8bc9680564368e04ec5035a9f92978bb6eeda"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs005182592a6c3">
+		<description>Cold Rush 128K (2026)(SpectrumNez)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="78862">
+				<rom name="Cold Rush 128K (2026)(SpectrumNez).tap" size="78862" crc="54c6342a" sha1="005182592a6c3e1a72ab44de53620149b25112c5"/>
 			</dataarea>
 		</part>
 	</software>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 4282 -->
+<!-- Number of items in this list = 4292 -->
 <softwarelist name="snes" description="snes loose roms">
 	<software name="snsd1346f1df3666">
 		<description>(demo) STRDEMO</description>
@@ -5772,6 +5772,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="snsee23e980193a1">
+		<description>CB Chara Wars - The Lost Gaaag T-Eng v0.2 (2026)(minhnhattonthat)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="CB Chara Wars - The Lost Gaaag T-Eng v0.2 (2026)(minhnhattonthat).sfc" size="2097152" crc="62d7e84e" sha1="ee23e980193a18fd6e48ff76a5cdb768de402dd6"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns329755a664774">
 		<description>cc (SMW1 Hack)</description>
 		<year>????</year>
@@ -8629,6 +8639,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="Dread Machine (Caracc) (SMW1 Hack).sfc" size="2097152" crc="a1d033c3" sha1="4b96ecbe2f2ac623f4f485f60d2a03c5d34c739a"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="snsf9fb6b097409e">
+		<description>Dreadroll v0.9.1 (2026)(Moonlit Soft)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="262144">
+				<rom name="Dreadroll v0.9.1 (2026)(Moonlit Soft).sfc" size="262144" crc="ca07e02f" sha1="f9fb6b097409e583df2640619347cd3bc672c8f9"/>
 			</dataarea>
 		</part>
 	</software>
@@ -11612,16 +11632,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="snsdb7407f394bad">
-		<description>First Queen - Ornic Senki (J)(1994)(Culture Brain).sfc</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="snes_cart">
-			<dataarea name="rom" size="1048576">
-				<rom name="First Queen - Ornic Senki (J)(1994)(Culture Brain).sfc.sfc" size="1048576" crc="be3de834" sha1="db7407f394badc1fc0978ce31073fc7a1a35599f"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="snsb71ad5890ff8d">
 		<description>FlashBack (E) [T+Spa_DeepQuasar]</description>
 		<year>????</year>
@@ -12269,6 +12279,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="4194304">
 				<rom name="Garou Densetsu Special (J)(1994)(Takara).sfc" size="4194304" crc="c1f68c7a" sha1="acd38fadc1b1919ac33d04fa0077ae0bd11f8562"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="snsde40f8b16b33d">
+		<description>Gegege no Kitarou - Fukkatsu! Tenma Daiou T-Eng (2026)(minhnhattonthat)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Gegege no Kitarou - Fukkatsu! Tenma Daiou T-Eng (2026)(minhnhattonthat).sfc" size="2097152" crc="b026ee6f" sha1="de40f8b16b33d3d4ed85de6744858b307455347b"/>
 			</dataarea>
 		</part>
 	</software>
@@ -13419,16 +13439,6 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="1048576">
 				<rom name="HOJA MAPAJUY MUJUGOO WAWA (SMW1 hack).sfc" size="1048576" crc="4671a8ea" sha1="2463d528adb6688c5b5ddf1a60b4d5d525e30e29"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="sns6dec225946050">
-		<description>Hokuto no Ken 5 - Tenma Ryuuseiden Ai Zesshou (J)(1992)(Toei Animation)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="snes_cart">
-			<dataarea name="rom" size="1048576">
-				<rom name="Hokuto no Ken 5 - Tenma Ryuuseiden Ai Zesshou (J)(1992)(Toei Animation).sfc" size="1048576" crc="68bdcbd7" sha1="6dec225946050ba3af1ef102f8c039ee3279c5d9"/>
 			</dataarea>
 		</part>
 	</software>
@@ -17582,6 +17592,26 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns25f230399369d">
+		<description>Makeruna! Makendou 2 T-Eng (2026)(mtlgames)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Makeruna! Makendou 2 T-Eng (2026)(mtlgames).sfc" size="4194304" crc="51b9388d" sha1="25f230399369db2ce8c37da31e59fb918f2229ea"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns72c2d5feffab0">
+		<description>Makeruna! Makendou T-Eng (2026)(mtlgames)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Makeruna! Makendou T-Eng (2026)(mtlgames).sfc" size="1048576" crc="2ca49b93" sha1="72c2d5feffab090b0a65a7e6c7231260ab0ebed0"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns64f797df9dce0">
 		<description>Manda Ver! Goemon II - O Estranho General MacGuiness PT-BR (2024)(Maverick Blue Warrior)</description>
 		<year>????</year>
@@ -19412,6 +19442,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns881fdd761e0a6">
+		<description>Mazinger Z T-Eng (2026)(Segata Kenshiro)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Mazinger Z T-Eng (2026)(Segata Kenshiro).sfc" size="2097152" crc="8d5e7903" sha1="881fdd761e0a6cd9700f524313a4bf4f7a684b69"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns56bdccc14a84f">
 		<description>Mazmorra Misteriosa 2 - Shiren al Vagabundo T-Spa v1.1 (2024)(semco)</description>
 		<year>????</year>
@@ -19469,6 +19509,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="4194304">
 				<rom name="Mega Man &amp; Bass T-Eng v1.1 (2002-2023)(Aeon Genesis, Blade133bo).sfc" size="4194304" crc="bb319f69" sha1="7ade242db58989b56a16706c30ef778249657259"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns1e1995b00c91a">
+		<description>Mega Man 7 - EX Edition v2.0 (2026)(VrepliroidV)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="6291456">
+				<rom name="Mega Man 7 - EX Edition v2.0 (2026)(VrepliroidV).sfc" size="6291456" crc="bf39df79" sha1="1e1995b00c91a5a3e119cfe3d031173642bf5d1d"/>
 			</dataarea>
 		</part>
 	</software>
@@ -20802,6 +20852,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns5a10bf6561a38">
+		<description>Motoko-chan's Wonder Kitchen T-Eng (2026)(CYRU5)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="1048576">
+				<rom name="Motoko-chan's Wonder Kitchen T-Eng (2026)(CYRU5).sfc" size="1048576" crc="311e3a73" sha1="5a10bf6561a386ac7f71c374c64973da8b35a294"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snse388e8912cc18">
 		<description>mottodasaku world (smw1 hack)</description>
 		<year>????</year>
@@ -21302,6 +21362,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns8be4d46e2556e">
+		<description>Natsuki Crisis Battle T-Eng (2026)(Game Translate)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2621440">
+				<rom name="Natsuki Crisis Battle T-Eng (2026)(Game Translate).sfc" size="2621440" crc="a90cf656" sha1="8be4d46e2556ea797acc770e95bc31e91806aa85"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns22157fc960239">
 		<description>NAV Mini-Demo (French Hack) (SMW1 Hack)</description>
 		<year>????</year>
@@ -21309,6 +21379,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="NAV Mini-Demo (French Hack) (SMW1 Hack).sfc" size="2097152" crc="8a7faee7" sha1="22157fc960239375d25d8a63db1749e3b2cbf702"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns84404110ecb12">
+		<description>Navy Seals (2026)(MaGic GaMes)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Navy Seals (2026)(MaGic GaMes).sfc" size="2097152" crc="dfce6f09" sha1="84404110ecb12562642ef32e68a2eb27651cf61a"/>
 			</dataarea>
 		</part>
 	</software>
@@ -22232,6 +22312,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns45b8124b84a13">
+		<description>Othello World T-Eng (2026)(mtlgames)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Othello World T-Eng (2026)(mtlgames).sfc" size="2097152" crc="7841e0f3" sha1="45b8124b84a1343f24ba5645c719ccdc19148d17"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns2ad1195e02d84">
 		<description>Other Castle II v0.9.2 (2023)(bogaa)</description>
 		<year>????</year>
@@ -23009,6 +23099,16 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="1572864">
 				<rom name="Popeye - Tale of Teasing Witch Sea Hag PT-BR v.Beta 1 (2018)(Ripman).sfc" size="1572864" crc="1602e6c2" sha1="3bdf75ec1afb15410a5860a49a1426c8bfe99df3"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="sns3209e7be29fe0">
+		<description>Popful Mail T-Eng v2.0.1 (2026)(Netrunner, JosepMC)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="Popful Mail T-Eng v2.0.1 (2026)(Netrunner, JosepMC).sfc" size="2097152" crc="7457c8bc" sha1="3209e7be29fe0ddb183f4238eb5318d54411b9e8"/>
 			</dataarea>
 		</part>
 	</software>
@@ -24892,16 +24992,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="sns209c55fd2a8d7">
-		<description>Seiken Densetsu 3 (J)(1995)(Squaresoft)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="snes_cart">
-			<dataarea name="rom" size="4194304">
-				<rom name="Seiken Densetsu 3 (J)(1995)(Squaresoft).sfc" size="4194304" crc="863ed0b8" sha1="209c55fd2a8d7963905e3048b7d40094d6bea965"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="sns097147dcac234">
 		<description>Seiken Densetsu 3 (Japan) [En v1.01 by LNF+Neill Corlett+SoM2Freak] [3 Player Hack v1.0 by Parlance]</description>
 		<year>????</year>
@@ -25339,16 +25429,6 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="524288">
 				<rom name="Sim City (BR).sfc" size="524288" crc="b75b06b4" sha1="0dc7024cab2eb558a012063f1061216c2f264354"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="sns46ff3f8a9b2e8">
-		<description>SimCity Jr. (Japan)(1996)(Imagineer)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="snes_cart">
-			<dataarea name="rom" size="2097152">
-				<rom name="SimCity Jr. (Japan)(1996)(Imagineer).sfc" size="2097152" crc="03503a0b" sha1="46ff3f8a9b2e85ee786d16ee7211b34967ef4567"/>
 			</dataarea>
 		</part>
 	</software>
@@ -33512,6 +33592,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns759177749108f">
+		<description>Street Fighter Alpha 2 - Enhanced Edition v5 (2026)(joflof)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="4194304">
+				<rom name="Street Fighter Alpha 2 - Enhanced Edition v5 (2026)(joflof).sfc" size="4194304" crc="32bdc208" sha1="759177749108f8ecb071560c4016b9e682e52e7d"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns7ddcb96e0d9fe">
 		<description>Street Fighter II (U)(1992)(Capcom)</description>
 		<year>????</year>
@@ -38742,6 +38832,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="sns8b56d63a05955">
+		<description>Super Punch-Out!! - Special Edition v2.0 (2026)(gallaux)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2621440">
+				<rom name="Super Punch-Out!! - Special Edition v2.0 (2026)(gallaux).sfc" size="2621440" crc="c3c0a547" sha1="8b56d63a0595595d2a1ce0a0cde083a9030ec97f"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snsfdf69d36d9ca5">
 		<description>Super Puyo Puyo (J)(1993)(Banpresto)</description>
 		<year>????</year>
@@ -42132,6 +42232,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="snse7992bf842d27">
+		<description>WolfSNenstein 3-D (2026)(Harry Ordyne)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="2097152">
+				<rom name="WolfSNenstein 3-D (2026)(Harry Ordyne).sfc" size="2097152" crc="215638f7" sha1="e7992bf842d279de20d9b3a82d075511bea86b5f"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="sns4e907a4c53c82">
 		<description>Wolverine - Feral Instinct (HACK)</description>
 		<year>????</year>
@@ -42712,6 +42822,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="snsa31899a61e1fa">
+		<description>Yu Yu Hakusho - Special Edition T-Eng v11.0 (2026)(maioni)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cart" interface="snes_cart">
+			<dataarea name="rom" size="3678976">
+				<rom name="Yu Yu Hakusho - Special Edition T-Eng v11.0 (2026)(maioni).sfc" size="3678976" crc="85c7573b" sha1="a31899a61e1fa53859cb6bc6457b63c7e7a0264d"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="snse424ec29289a8">
 		<description>Yu Yu Hakusho 2 - The Fighting Chapter PT-BR v1.0 (2024)(Hextinkers)</description>
 		<year>????</year>
@@ -42729,16 +42849,6 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="Yu Yu Hakusho 2 - The Fighting Chapter PT-BR v1.2 (2024-26)(Hextinkers).sfc" size="2097152" crc="38769d36" sha1="982b49c796e908eca0aa2aaff0749a8ff5ca0764"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="sns158cf857f54a4">
-		<description>Yuu Yuu Hakusho - Tokubetsu Hen (J)(1994)(Namcot)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="snes_cart">
-			<dataarea name="rom" size="2097152">
-				<rom name="Yuu Yuu Hakusho - Tokubetsu Hen (J)(1994)(Namcot).sfc" size="2097152" crc="535cccac" sha1="158cf857f54a45edd2e8360495546faae35ede05"/>
 			</dataarea>
 		</part>
 	</software>
@@ -42779,16 +42889,6 @@
 		<part name="cart" interface="snes_cart">
 			<dataarea name="rom" size="2097152">
 				<rom name="Zenki (V0.9).sfc" size="2097152" crc="ef0fcb69" sha1="b5f40f320fb955996c61069919f7fa849251a4ee"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="snsb4d2f8c26d8aa">
-		<description>Zero 4 Champ RR (Japan)(1994)(Media Rings)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="snes_cart">
-			<dataarea name="rom" size="2097152">
-				<rom name="Zero 4 Champ RR (Japan)(1994)(Media Rings).sfc" size="2097152" crc="48e9887f" sha1="b4d2f8c26d8aac46bb56fb318084b968bfc04241"/>
 			</dataarea>
 		</part>
 	</software>

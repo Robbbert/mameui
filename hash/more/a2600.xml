@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8165 -->
+<!-- Number of items in this list = 8161 -->
 <softwarelist name="a2600" description="a2600 loose roms">
 	<software name="a2620d41e7c06004">
 		<description>(000 - $F800) Game Select</description>
@@ -42532,26 +42532,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="a26c43ab196ecbb3">
-		<description>Immies &amp; Aggies (Brazil, Unl)(1983)(CCE)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="a2600_cart">
-			<dataarea name="rom" size="4096">
-				<rom name="Immies &amp; Aggies (Brazil, Unl)(1983)(CCE).a26" size="4096" crc="bfd8c8f9" sha1="c43ab196ecbb32b71d2bd0ac5c86ed866286415d"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="a26603b4ecc79797">
-		<description>Immies &amp; Aggies (USA, Proto)(1983)(ZiMAG)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="a2600_cart">
-			<dataarea name="rom" size="4096">
-				<rom name="Immies &amp; Aggies (USA, Proto)(1983)(ZiMAG).a26" size="4096" crc="86244c24" sha1="603b4ecc797972d32f2f3b8e66ebdde5aaf51a07"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="a266ce59cfdaabd6">
 		<description>Inca__s_Revenge_3.5</description>
 		<year>????</year>
@@ -64852,16 +64832,6 @@
 			</dataarea>
 		</part>
 	</software>
-	<software name="a26cb3bb28bc4f08">
-		<description>Rubik's Cube 3-D (USA, Proto)(1982)(Atari)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="a2600_cart">
-			<dataarea name="rom" size="4096">
-				<rom name="Rubik's Cube 3-D (USA, Proto)(1982)(Atari).a26" size="4096" crc="47bfd42c" sha1="cb3bb28bc4f08313ea8ed9ff395ca34271d3c499"/>
-			</dataarea>
-		</part>
-	</software>
 	<software name="a269ec84fac47f40">
 		<description>Rubik's Cube 3D Demo (25-11-2002) (TJ)</description>
 		<year>????</year>
@@ -66239,16 +66209,6 @@
 		<part name="cart" interface="a2600_cart">
 			<dataarea name="rom" size="4096">
 				<rom name="secret (jumpman).a26" size="4096" crc="32b17ed9" sha1="6d6c59dafd7f94c885b70e3c654ff41cf6d1654b"/>
-			</dataarea>
-		</part>
-	</software>
-	<software name="a261914f57ab0a6f">
-		<description>Secret Agent (USA, Proto)(1983)(Data Age)</description>
-		<year>????</year>
-		<publisher>unknown</publisher>
-		<part name="cart" interface="a2600_cart">
-			<dataarea name="rom" size="4096">
-				<rom name="Secret Agent (USA, Proto)(1983)(Data Age).a26" size="4096" crc="d16c45f9" sha1="1914f57ab0a6f221f2ad344b244a3cdd7b1d991a"/>
 			</dataarea>
 		</part>
 	</software>
