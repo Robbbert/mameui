@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-<!-- Number of items in this list = 8270 -->
+<!-- Number of items in this list = 8276 -->
 <softwarelist name="spectrum_cass" description="spectrum_cass loose roms">
 	<software name="zxs54eb2ea1cbe49">
 		<description>(demo)63 BIT 3 (19xx)(-)</description>
@@ -4229,6 +4229,16 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="15425">
 				<rom name="Aero Pal.tap" size="15425" crc="2cb4b2d9" sha1="de8610b98bbed19e4da008de44ce3ee34fdc80b5"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsd913542e5534c">
+		<description>Aether Sub 128K (2026)(Quatro Games)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="102737">
+				<rom name="Aether Sub 128K (2026)(Quatro Games).tap" size="102737" crc="f4e2bfa7" sha1="d913542e5534c58bb0aa337291bc47f06e66eea2"/>
 			</dataarea>
 		</part>
 	</software>
@@ -24272,6 +24282,16 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxsa0fbe58c93dec">
+		<description>Escape from the Dragon Temple 128K (2026)(Eugene Cherepanov)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="93974">
+				<rom name="Escape from the Dragon Temple 128K (2026)(Eugene Cherepanov).tzx" size="93974" crc="fe8b1c87" sha1="a0fbe58c93dec199950f78222cb623f9fa065d0c"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxsc422a5496e661">
 		<description>Escape From The Planet Of The Robot Monsters (1990)(Domark)</description>
 		<year>????</year>
@@ -25272,6 +25292,26 @@
 			</dataarea>
 		</part>
 	</software>
+	<software name="zxsad2ef526f0fdb">
+		<description>Fantasy Lore - Part 1 EN 128K (2026)(Trixelab)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="111232">
+				<rom name="Fantasy Lore - Part 1 EN 128K (2026)(Trixelab).tap" size="111232" crc="67dbf674" sha1="ad2ef526f0fdbcd7b7bcdaf72f30f310252c37d9"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs28e28e29067a6">
+		<description>Fantasy Lore - Parte 1 ES 128K (2026)(Trixelab)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="112447">
+				<rom name="Fantasy Lore - Parte 1 ES 128K (2026)(Trixelab).tap" size="112447" crc="1fb93fb8" sha1="28e28e29067a686600949b31f1172c2753ed0194"/>
+			</dataarea>
+		</part>
+	</software>
 	<software name="zxsbe1df6f7d3572">
 		<description>Fantasy Zone - Escape from the Pyramid 128K (2016)(GreenWebSevilla)</description>
 		<year>????</year>
@@ -25949,6 +25989,26 @@
 		<part name="cass" interface="spectrum_cass">
 			<dataarea name="cass" size="15203">
 				<rom name="Fireflash (1983)(Abacus Programs).tap" size="15203" crc="6f16e3c8" sha1="dbba93e4cf9c8114e78dbe28054355b6f1c72640"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxsda44ce012433f">
+		<description>Fireflies &amp; Co. EN 128K (2027)(Alf &amp; Claude)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="66396">
+				<rom name="Fireflies &amp; Co. EN 128K (2027)(Alf &amp; Claude).tap" size="66396" crc="64608789" sha1="da44ce012433fbb95d14f901e210f10f9f45751c"/>
+			</dataarea>
+		</part>
+	</software>
+	<software name="zxs8607f91bd1467">
+		<description>Fireflies &amp; Co. ES 128K (2027)(Alf &amp; Claude)</description>
+		<year>????</year>
+		<publisher>unknown</publisher>
+		<part name="cass" interface="spectrum_cass">
+			<dataarea name="cass" size="66525">
+				<rom name="Fireflies &amp; Co. ES 128K (2027)(Alf &amp; Claude).tap" size="66525" crc="0bcc7ddd" sha1="8607f91bd14676d7f19ccba12a97e55e10cb071b"/>
 			</dataarea>
 		</part>
 	</software>
